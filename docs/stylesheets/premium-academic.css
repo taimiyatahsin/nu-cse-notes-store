@@ -779,3 +779,19 @@
 @media (prefers-reduced-motion: reduce) {
   .md-header, .md-typeset .portal-hero { animation: none !important; }
 }
+
+
+/* Off-white reading theme — keep NU green identity in navigation and accents */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f7f8f5;
+  --paper: #ffffff;
+  --cream: #f0f3ee;
+  --line: #e4e9e2;
+  --md-default-fg-color: #26352c;
+}
+.md-main, .md-container, body { background: var(--md-default-bg-color); }
+.md-typeset .grid.cards > ul > li,
+.library-controls, .library-empty,
+.study-stat, .study-list-row,
+.site-subject-navigation { background-color: var(--paper); }
+.md-typeset .portal-note { background: linear-gradient(110deg, #fff, #f0f5ef); }
