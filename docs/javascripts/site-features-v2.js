@@ -138,7 +138,7 @@
     const m=document.createElement("link");m.rel="manifest";m.href=new URL("manifest.webmanifest",BASE).href;document.head.appendChild(m);
     const icon=document.createElement("link");icon.rel="icon";icon.type="image/svg+xml";icon.href=new URL("assets/icons/app-icon.svg",BASE).href;document.head.appendChild(icon);
     let color=document.querySelector('meta[name="theme-color"]');if(!color){color=document.createElement("meta");color.name="theme-color";document.head.appendChild(color);}
-    const syncThemeColor=()=>{color.content=document.documentElement.getAttribute("data-md-color-scheme")==="slate"?"#101d18":"#f7faf7";};
+    const syncThemeColor=()=>{color.content=document.documentElement.getAttribute("data-md-color-scheme")==="slate"?"#101d18":"#e8f3ec";};
     syncThemeColor();
     new MutationObserver(syncThemeColor).observe(document.documentElement,{attributes:true,attributeFilter:["data-md-color-scheme"]});
     if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register(new URL("service-worker.js",BASE).href,{scope:BASE.pathname}).catch(()=>{});
