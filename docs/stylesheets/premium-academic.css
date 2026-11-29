@@ -14,7 +14,7 @@
   --md-primary-fg-color--dark: #10203a;
   --md-accent-fg-color: #24a0b5;
   --line: #e1e8f2;
-  --paper: #ffffff;
+  --paper: #f3f8f4;
   --ink: #202d42;
   --muted: #64748b;
   --forest: #315fbd;
@@ -693,13 +693,13 @@
   --portal-shadow-hover: 0 14px 34px rgba(7, 91, 59, .13);
 }
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #f7faf7;
+  --md-default-bg-color: #e8f3ec;
   --md-default-fg-color: #20342a;
   --md-primary-fg-color: #075b3b;
   --md-primary-fg-color--dark: #06452e;
   --md-accent-fg-color: #23845a;
   --paper: #ffffff;
-  --cream: #e8f3ec;
+  --cream: #dceee2;
   --ink: #20342a;
   --muted: #63766a;
   --line: #dce9df;
