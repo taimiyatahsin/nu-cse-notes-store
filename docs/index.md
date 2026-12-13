@@ -1,199 +1,135 @@
 # NU CSE Notes Store
 
+A structured collection of study notes, course references and practical tools for the National University CSE programme.
+
 <div class="portal-hero" markdown>
-<p class="eyebrow">National University · Computer Science & Engineering</p>
+<p class="eyebrow">COURSE MATERIALS · PROGRAMMING · STUDY TOOLS</p>
 
-## Your CSE study space, organised.
+## Study by subject. Practise with purpose.
 
-A student-friendly academic resource hub for clear notes, practical programming, course references and everyday study tools. Find what you need, understand the topic, and prepare with confidence.
+Find course notes, worked examples, programming exercises and reference tools in one place. Start with a subject or search for a topic.
 
-[Explore study resources](tools/notes-library.md){ .md-button .md-button--primary }
-[Browse First Semester](subjects/semester-1/index.md){ .md-button }
-[Browse the syllabus](syllabus/index.md){ .md-button }
+[First Semester Subjects](subjects/semester-1/index.md){ .md-button .md-button--primary }
+[Browse Study Resources](tools/notes-library.md){ .md-button }
+[View Syllabus](syllabus/index.md){ .md-button }
 </div>
 
-<div class="portal-note" markdown>
-**Built for students:** focused explanations, readable academic notes and practical tools in one place. Use the search bar or press **Ctrl + K** to find a topic quickly.
-</div>
+## First semester
 
-## Official NU quick links
+The subject directory includes all seven subjects. Choose a course to see its available notes and learning materials.
 
 <div class="grid cards" markdown>
 
--   :material-login: **Professional Applicant Login**
+- **Structured Programming Language (510201)**
 
-    Open the official NU applicant login. Select the relevant programme/application option; availability depends on the current admission cycle.
+  C programming concepts, algorithms and worked examples.
 
-    [Open NU Admission Portal](https://app.nu.edu.bd/nu-web/applicantLogin.action){ target="_blank" rel="noopener" }
+  [Open SPL](subjects/spl/index.md)
 
--   :material-bullhorn: **Official Admission Notices**
+- **SPL Laboratory (510202)**
 
-    Check official admission circulars, application dates, merit lists and release-slip updates.
+  Programming exercises and laboratory materials.
 
-    [View Admission Notices](https://www.nu.ac.bd/Admission-and-Registration-Cell-Notices.php){ target="_blank" rel="noopener" }
+  [Open SPL Lab](subjects/spl-lab/index.md)
 
--   :material-file-check: **Notice Search & Authenticity Check**
+- **Electrical and Electronic Circuits (510203)**
 
-    Search official NU notices and compare the published title, date and document details before trusting a forwarded PDF or screenshot.
+  Circuit theory and electronic fundamentals.
 
-    [Open Official Notice & Instruction Board](https://newsite.nu.ac.bd/noticeinstruction.php){ target="_blank" rel="noopener" }
+  [Open EEC](subjects/eec/index.md)
 
--   :material-calendar-clock: **Exam Routine & Schedule**
+- **EEC Laboratory (510204)**
 
-    Find examination notices, published routines, form-fill-up updates and centre-related announcements.
+  Practical circuit experiments and lab materials.
 
-    [View Official Examination Schedule](https://www.nu.ac.bd/Exam-Controller-Office-Notices.php){ target="_blank" rel="noopener" }
+  [Open EEC Lab](subjects/eec-lab/index.md)
 
--   :material-card-account-details: **Admit Card Portal**
+- **Calculus (510205)**
 
-    Open NU's official online-services page for admit-card-related services and instructions. Some admit-card downloads are handled through colleges.
+  Limits, differentiation, integration and applications.
 
-    [Open Admit Card Portal](https://newsite.nu.ac.bd/?lang=bn){ target="_blank" rel="noopener" }
+  [Open Calculus](subjects/cal/index.md)
 
--   :material-shield-check: **Certificate & Marksheet Verification**
+- **Physics (510207)**
 
-    Use NU's official online-services directory to locate verification services for certificates, marksheets and WES-related documents.
+  Core physics topics and study references.
 
-    [Open NU Online Services](https://newsite.nu.ac.bd/?lang=en){ target="_blank" rel="noopener" }
+  [Open Physics](subjects/phy/index.md)
 
--   :material-account-school: **Student Services & Academic Applications**
+- **English (510209)**
 
-    Use NU's official service directory for Student Login, certificate/marksheet verification, admit-card services and academic applications.
+  Grammar, reading, writing and communication.
 
-    [Open NU Student Services Directory](https://newsite.nu.ac.bd/?lang=en){ target="_blank" rel="noopener" }
-
--   :material-form-select: **Online Exam Form Fill-up**
-
-    Access the official form-fill-up area for Degree, Honours, Professional and Masters examinations.
-
-    [Open Online Form Fill-up](https://newsite.nu.ac.bd/online-form-fill-up.php?lang=en){ target="_blank" rel="noopener" }
-
-
--   :material-archive-check: **NU Notice & Instruction Archive**
-
-    Browse official university notices and instructions.
-
-    [Open Notice Archive](https://newsite.nu.ac.bd/noticeinstruction.php){ target="_blank" rel="noopener" }
-
--   :material-poll: **Professional Results**
-
-    Open the National University result portal for examination results.
-
-    [Check NU Results](http://result.nu.ac.bd){ target="_blank" rel="noopener" }
-
--   :material-web: **National University Website**
-
-    Main official website for university updates, services and academic information.
-
-    [Visit NU Official Website](https://www.nu.ac.bd/){ target="_blank" rel="noopener" }
+  [Open English](subjects/eng/index.md)
 
 </div>
 
-<div class="portal-note" markdown>
-**Notice safety tip:** There is no separate notice-authentication tool linked here. To verify a notice, find the same notice on an official NU notice page and match its title, date and document details. Do not rely only on forwarded screenshots or unofficial social posts.
-</div>
+[View the complete First Semester directory](subjects/semester-1/index.md)
 
-## Explore the academic portal
+## Study tools
 
 <div class="grid cards" markdown>
 
--   :material-school-outline: **Complete CSE syllabus**
+- **CGPA Calculator**
 
-    Browse the supplied four-year, eight-semester programme structure, course codes and credit hours.
+  Calculate semester GPA and cumulative CGPA using course credits and grade points.
 
-    [Explore syllabus](syllabus/index.md)
+  [Open calculator](tools/cgpa-calculator.md)
 
--   :material-book-open-page-variant: **Subject notes**
+- **Programming Hub**
 
-    Chapter-wise learning materials, definitions, formulas, solved problems and revision guides for currently published subjects.
+  Review C programming concepts and practise with examples.
 
-    [Open First Semester Overview](subjects/semester-1/index.md)
+  [Open programming hub](tools/programming-hub.md)
 
--   :material-calculator-variant: **CGPA calculator**
+- **Question Resources**
 
-    Estimate semester GPA and cumulative CGPA with course credits and grade points.
+  Browse available question-bank links and past-paper references. Source labels indicate where materials came from.
 
-    [Calculate CGPA](tools/cgpa-calculator.md)
+  [Browse resources](tools/pyq-library.md)
 
--   :material-code-braces: **Programming hub**
+- **Formula Sheets**
 
-    Build C programming foundations through explanations, examples and practice.
+  Quick references for Calculus, Physics and Electrical and Electronic Circuits.
 
-    [Start coding](tools/programming-hub.md)
+  [View formula sheets](tools/formula-sheets.md)
 
--   :material-file-document-multiple-outline: **Question resources**
+- **Notes Library**
 
-    Find available question-bank and past-paper references with source labels.
+  Search and filter published notes, lab materials and revision guides.
 
-    [Browse questions](tools/pyq-library.md)
+  [Browse notes](tools/notes-library.md)
 
--   :material-function-variant: **Formula sheets**
+- **Study Dashboard**
 
-    Review quick-reference formulas for Calculus, Physics and Electrical and Electronic Circuits.
+  Revisit saved pages and track your own reading progress.
 
-    [Open formula sheets](tools/formula-sheets.md)
-
--   :material-library-shelves: **Smart notes library**
-
-    Search and filter available notes, lab materials, chapter guides and revision resources.
-
-    [Browse study library](tools/notes-library.md)
-
--   :material-bookmark-multiple-outline: **My library & bookmarks**
-
-    Save useful pages, revisit your reading list and back up local study data.
-
-    [Open my library](tools/bookmarks.md)
-
--   :material-chart-box-outline: **My Study Dashboard**
-
-    Track completed study pages, revisit recent pages and see the available PDF collection.
-
-    [Open study dashboard](tools/study-dashboard.md)
-
--   :material-cellphone-arrow-down: **Study offline**
-
-    Learn how to install the site and prepare pages for offline reading on supported browsers.
-
-    [Offline access guide](offline.md)
+  [Open dashboard](tools/study-dashboard.md)
 
 </div>
 
-## Contact & feedback
+## Official university links
 
-<div class="portal-note" markdown>
-Have an idea to improve the website, found a bug or need a study PDF or other learning resource? Feel free to email me with your suggestions, feedback, corrections or requests.
+Use National University sources for current notices, examination schedules and academic instructions.
 
-[Send an Email](mailto:taimiyatahsin1@gmail.com?subject=NU%20CSE%20Notes%20Store%20-%20Feedback%20or%20Study%20Resource%20Request){ .md-button .md-button--primary }
+- [NU official website](https://www.nu.ac.bd/)
+- [Admission and registration notices](https://www.nu.ac.bd/Admission-and-Registration-Cell-Notices.php)
+- [Examination Controller notices](https://www.nu.ac.bd/Exam-Controller-Office-Notices.php)
+- [Official notice and instruction board](https://newsite.nu.ac.bd/noticeinstruction.php)
+- [Online exam form fill-up](https://newsite.nu.ac.bd/online-form-fill-up.php?lang=en)
+- [NU results](http://result.nu.ac.bd)
+- [Professional syllabus archive](https://www.nu.ac.bd/syllabus-professionals.php)
 
-[View contact details](contact.md)
-</div>
+Check the latest notice and confirm examination requirements with your department. Links and services may change.
 
-## The CSE programme at a glance
+## About the materials
 
-| Year | Semester | Credits in the supplied syllabus |
-|---|---:|---:|
-| First Year | I | 18.0 |
-| First Year | II | 16.5 |
-| Second Year | III | 18.0 |
-| Second Year | IV | 16.5 |
-| Third Year | V | 16.5 |
-| Third Year | VI | 16.5 |
-| Fourth Year | VII | 18.0 |
-| Fourth Year | VIII | 18.0 |
+This is an independent study resource and is not an official National University website. The syllabus overview references the NU CSE syllabus effective from the 2017–2018 session; it may not apply unchanged to every admission session. Confirm your applicable syllabus and examination scope with your department.
 
-Semester VIII includes compulsory major theory courses, a Project/Industry Attachment, and one optional theory course with its corresponding optional lab. See the [full course-by-course list and source notes](syllabus/index.md).
+Newly written exercises are practice materials, not verified previous-year questions. Question-paper links and student-uploaded copies are secondary sources and should be checked before use. Detailed notes are currently concentrated on the first semester; listing a course does not mean that a complete set of notes is available for it.
 
-## A simple way to study
+## Feedback and resource requests
 
-1. Choose your subject and chapter.
-2. Understand the standard definition and core concept.
-3. Follow worked examples, calculations or code traces.
-4. Attempt practice questions independently.
-5. Save useful pages and revisit topics that need more practice.
+Report an error, suggest a site improvement or request a study resource by email.
 
-## Academic reference & transparency
-
-The programme overview is based on the user-supplied National University CSE syllabus document effective from the 2017–2018 session. National University lists the 2017–2018 CSE (Honours) syllabus in its [official syllabus archive](https://www.nu.ac.bd/syllabus-professionals.php). This does not establish that the same syllabus applies to every later admission session.
-
-The detailed notes currently published focus mainly on First Semester. Listing all eight semesters does not mean detailed notes for every course are already available. These are independent study materials, not official NU publications. Newly written exercises are practice questions, not verified previous-year questions. Always confirm your applicable syllabus, course scope and examination instructions with your department and the latest NU notices.
+[Email taimiyatahsin1@gmail.com](mailto:taimiyatahsin1@gmail.com?subject=NU%20CSE%20Notes%20Store%20Feedback){ .md-button }
