@@ -84,6 +84,15 @@ C Programming Language.
 ### Chapter 06: Advanced Programming Concepts
 - [📖 Read Chapter 06](chapter-06-advanced-c.md)
 
+
+## Board questions & exam suggestion
+
+- [Board Questions & Exam Suggestion](board-question-suggestion.md) — 210 listed questions (Chapters 1–12) grouped into types, with must-do questions, duplicate topics and a suggested study order.
+- [Shortcut Basics](shortcut-basics.md) — basics, template code and must-do questions for every chapter.
+- [Topic-wise Solved](topicwise-solved.md) — one model solution per question type, with logic, code and dry run.
+
+Suggested study order for limited time: **Chapter 4 → 5 → 8 → 6 → 11 → 7 → 9 → 10 → 12 → 1 → 2 → 3**. Priority reflects repetition/recency in the compiled lists; no question is guaranteed.
+
 ## Question resources
 
 - [NU CSE SPL Question Bank (Subject Code 510201)](https://www.scribd.com/document/862105744/National-University-CSE-Question-Bank-1st-First-Semester)
@@ -116,4 +125,4 @@ C Programming Language.
 
 ## My PDF Notes
 
-For your own additional PDFs, upload files to `docs/pdfs/semester-1/spl/` in the repository, then add their links to the [All PDFs Library](../../tools/pdf-library.md).
+Board-question, shortcut and solved pages for this subject are linked above. PDF versions will be added to the [All PDFs Library](../../tools/pdf-library.md). For additional PDFs, upload files to `docs/pdfs/semester-1/spl/` in the repository, then add their links to the library.

@@ -41,6 +41,7 @@ nav:
       - Grade Scale: tools/grade-scale.md
       - Programming Hub: tools/programming-hub.md
       - PYQ Library: tools/pyq-library.md
+      - Board Questions & Exam Suggestion: tools/exam-suggestion.md
       - Smart Notes Library: tools/notes-library.md
       - All PDFs Library: tools/pdf-library.md
       - Formula Sheets: tools/formula-sheets.md
@@ -52,14 +53,25 @@ nav:
       - Semester Overview: subjects/semester-1/index.md
       - SPL (510201):
           - Subject Overview: subjects/spl/index.md
+          - Board Questions & Exam Suggestion: subjects/spl/board-question-suggestion.md
+          - Shortcut Basics: subjects/spl/shortcut-basics.md
+          - Topic-wise Solved: subjects/spl/topicwise-solved.md
           - Exam Revision Guide: subjects/spl/exam-revision-guide.md
       - SPL Lab (510202): subjects/spl-lab/index.md
-      - EEC (510203): subjects/eec/index.md
+      - EEC (510203):
+          - Subject Overview: subjects/eec/index.md
+          - Board Questions & Exam Suggestion: subjects/eec/board-question-suggestion.md
+          - Shortcut Basics: subjects/eec/shortcut-basics.md
+          - Topic-wise Solved: subjects/eec/topicwise-solved.md
       - EEC Lab (510204): subjects/eec-lab/index.md
       - Calculus (510205):
           - Subject Overview: subjects/cal/index.md
           - Exam Revision Guide: subjects/cal/exam-revision-guide.md
-      - Physics (510207): subjects/phy/index.md
+      - Physics (510207):
+          - Subject Overview: subjects/phy/index.md
+          - Board Questions & Exam Suggestion: subjects/phy/board-question-suggestion.md
+          - Shortcut Basics: subjects/phy/shortcut-basics.md
+          - Topic-wise Solved: subjects/phy/topicwise-solved.md
       - English (510209): subjects/eng/index.md
 
 markdown_extensions:

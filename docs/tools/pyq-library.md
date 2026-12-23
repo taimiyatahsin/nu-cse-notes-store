@@ -6,6 +6,13 @@ This page collects question-paper resources currently linked in the Notes Store.
 
 ### SPL — Course Code 510201
 
+**In this repository**
+
+- [Board Questions & Exam Suggestion](../subjects/spl/board-question-suggestion.md) — 210 listed questions (Chapters 1–12) grouped into types, with must-do questions and a suggested study order.
+- [Shortcut Basics](../subjects/spl/shortcut-basics.md) · [Topic-wise Solved](../subjects/spl/topicwise-solved.md)
+
+**External paper copies and question banks**
+
 - [NU CSE SPL Question Bank](https://www.scribd.com/document/862105744/National-University-CSE-Question-Bank-1st-First-Semester)
 - [2019 NU CSE question paper copy](https://www.scribd.com/document/600047294/2019-NU-Question)
 - [2020 NU CSE question paper copy](https://www.scribd.com/document/600047603/2020-NU-Question)
@@ -25,6 +32,22 @@ Related notes: [SPL syllabus and chapter notes](../subjects/spl/index.md).
 
 Related notes: [Calculus syllabus and chapter notes](../subjects/cal/index.md).
 
+### EEC — Course Code 510203
+
+- [Board Questions & Exam Suggestion](../subjects/eec/board-question-suggestion.md) — Chapters 1–8 grouped into types, with must-do questions, duplicate topics and a suggested study order.
+- [Shortcut Basics](../subjects/eec/shortcut-basics.md) · [Topic-wise Solved](../subjects/eec/topicwise-solved.md)
+
+Related notes: [EEC syllabus and chapter notes](../subjects/eec/index.md).
+
+### Physics — Course Code 510207
+
+- [Board Questions & Exam Suggestion](../subjects/phy/board-question-suggestion.md) — Topics 1–4 grouped into types, with must-do derivations and calculations.
+- [Shortcut Basics](../subjects/phy/shortcut-basics.md) · [Topic-wise Solved](../subjects/phy/topicwise-solved.md)
+
+Related notes: [Physics syllabus and chapter notes](../subjects/phy/index.md). Confirm with your teacher whether Topic 1 (electrostatics and capacitance) is examinable in your session.
+
+See also the combined [Board Questions & Exam Suggestion](exam-suggestion.md) hub for how to study these checklists type by type.
+
 ## Question-source policy
 
 - Paper copies and question banks hosted by Scribd or Google Drive are **student-uploaded secondary sources**, not an official NU-hosted archive.
@@ -35,4 +58,4 @@ Related notes: [Calculus syllabus and chapter notes](../subjects/cal/index.md).
 
 ## Not yet organized here
 
-Dedicated paper collections for SPL Lab, EEC, EEC Lab, Physics and English still need source verification and organization. No paper years are invented to fill these gaps.
+Board-question checklists are now organized for SPL, EEC and Physics above. Dedicated paper collections for SPL Lab, EEC Lab and English still need source verification and organization. No paper years are invented to fill these gaps.

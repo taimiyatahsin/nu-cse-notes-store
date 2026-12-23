@@ -10,6 +10,7 @@ A free, chapter-wise learning and practice website for first-semester CSE studen
 - Subject-wise notes for SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English.
 - Concise, exam-focused notes with standard definitions, key concepts, formulas, derivations, solved problems and practice questions.
 - Focused worked examples, formula sheets, C programming practice and exam revision checklists.
+- Board-question checklists and exam suggestions for SPL (510201), EEC (510203) and Physics (510207), grouped into question types with must-do questions, shortcut basics, topic-wise solved model answers (see `docs/tools/exam-suggestion.md`).
 - Code explanations with logic, sample output and dry-run tables where appropriate.
 - Student tools including a CGPA calculator, grade scale, programming hub and question-resource library.
 

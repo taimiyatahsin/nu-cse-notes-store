@@ -82,11 +82,11 @@ The subject directory includes all seven subjects. Choose a course to see its av
 
   [Open programming hub](tools/programming-hub.md)
 
-- **Question Resources**
+- **Board Questions & Exam Suggestion**
 
-  Browse available question-bank links and past-paper references. Source labels indicate where materials came from.
+  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics and topic-wise solved model answers.
 
-  [Browse resources](tools/pyq-library.md)
+  [Open exam suggestion](tools/exam-suggestion.md) · [Question resources](tools/pyq-library.md)
 
 - **Formula Sheets**
 

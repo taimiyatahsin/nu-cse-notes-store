@@ -66,7 +66,7 @@ Welcome to the NU CSE First Semester study area. This page is the central direct
 
 1. Select any subject card to open that subject's dedicated overview.
 2. Use its chapter links to study individual topics.
-3. Check revision guides and question resources before exams.
+3. Before exams, work through the [Board Questions & Exam Suggestion](../../tools/exam-suggestion.md) checklists for SPL, EEC and Physics — one question type at a time, with shortcut basics and topic-wise solved model answers.
 4. Use the site search to find a specific topic across the study portal.
 
 **Navigation note:** Opening the First Semester section now leads to this subject directory. SPL will open only when you select the SPL card or its subject link.

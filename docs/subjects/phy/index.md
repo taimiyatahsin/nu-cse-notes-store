@@ -97,7 +97,16 @@ This repository uses the syllabus reference effective from Session 2017–2018. 
 For examination scope, follow the syllabus and instructions confirmed by your department.
 
 
+
+## Board Questions & Exam Suggestion
+
+- [Board Questions & Exam Suggestion](board-question-suggestion.md) — Topics 1–4 grouped into question types, with must-do derivations, calculations and duplicate topics.
+- [Shortcut Basics](shortcut-basics.md) — basics, formulas and must-do questions for every topic.
+- [Topic-wise Solved](topicwise-solved.md) — one model solution per question type.
+
+Suggested study order: **Topic 1 → 2 → 3 → 4**. Note the scope distinction above: confirm with your teacher whether Topic 1 (electrostatics and capacitance) is examinable in your session. No question is guaranteed.
+
 ## My PDF Notes
 
-Your personal PDF notes for this subject will appear here. [Browse the All PDFs Library](../../tools/pdf-library.md) to find available files or learn where to upload new ones.
+Board-question, shortcut and solved pages for this subject are linked above. PDF versions will be added to the [All PDFs Library](../../tools/pdf-library.md).
 

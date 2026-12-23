@@ -13,6 +13,11 @@ A central collection of PDF notes created and added for the NU CSE Notes Store. 
 
 ### Structured Programming Language (510201)
 
+**Board questions & exam suggestion (read online)**
+
+
+Read online: [Board Questions & Exam Suggestion](../subjects/spl/board-question-suggestion.md) · [Shortcut Basics](../subjects/spl/shortcut-basics.md) · [Topic-wise Solved](../subjects/spl/topicwise-solved.md)
+
 **Uploaded SPL resources (16 PDFs)**
 
 - **Board question C program solve** · [View PDF](../pdfs/semester-1/spl/Board%20question%20C%20program%20solve.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/spl/Board%20question%20C%20program%20solve.pdf){ download="Board question C program solve.pdf" }
@@ -39,6 +44,13 @@ A central collection of PDF notes created and added for the NU CSE Notes Store. 
 
 ### Electrical and Electronic Circuit (510203)
 
+**Board questions & exam suggestion (read online)**
+
+
+Read online: [Board Questions & Exam Suggestion](../subjects/eec/board-question-suggestion.md) · [Shortcut Basics](../subjects/eec/shortcut-basics.md) · [Topic-wise Solved](../subjects/eec/topicwise-solved.md)
+
+**Other EEC resources**
+
 - **EEC Kit** · [View PDF](../pdfs/semester-1/eec/EEC-Kit-GitHub.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eec/EEC-Kit-GitHub.pdf){ download="EEC-Kit-GitHub.pdf" }
 
 ### Calculus (510205)
@@ -54,6 +66,11 @@ A central collection of PDF notes created and added for the NU CSE Notes Store. 
 - **TRIGONMETRY Sheet final cor_260917_204630** · [View PDF](../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ download="TRIGONMETRY Sheet final cor_260917_204630.pdf" }
 
 ### Physics (510207)
+
+**Board questions & exam suggestion (read online)**
+
+
+Read online: [Board Questions & Exam Suggestion](../subjects/phy/board-question-suggestion.md) · [Shortcut Basics](../subjects/phy/shortcut-basics.md) · [Topic-wise Solved](../subjects/phy/topicwise-solved.md)
 
 **Uploaded Physics resources (4 PDFs)**
 

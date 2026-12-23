@@ -45,7 +45,7 @@ Find study notes, chapter guides, laboratory materials and revision resources in
 
     <span class="library-tags" data-subject="spl" data-type="subject chapter revision" data-search="C programming algorithms pseudocode flowchart">510201 · Subject notes</span>
 
-    [Open subject](../subjects/spl/index.md) · [Exam revision](../subjects/spl/exam-revision-guide.md) · [Algorithms and flowcharts](../subjects/spl/algorithm-flowchart-pseudocode.md)
+    [Open subject](../subjects/spl/index.md) · [Board questions & suggestion](../subjects/spl/board-question-suggestion.md) · [Shortcut basics](../subjects/spl/shortcut-basics.md) · [Topic-wise solved](../subjects/spl/topicwise-solved.md) · [Exam revision](../subjects/spl/exam-revision-guide.md)
 
 -   **Structured Programming Language Lab**
 
@@ -57,7 +57,7 @@ Find study notes, chapter guides, laboratory materials and revision resources in
 
     <span class="library-tags" data-subject="eec" data-type="subject chapter" data-search="AC circuits network theorems semiconductors diodes transistors">510203 · Subject notes</span>
 
-    [Open subject](../subjects/eec/index.md) · [AC fundamentals](../subjects/eec/chapter-01-ac-fundamentals.md) · [Network theorems](../subjects/eec/chapter-02-network-theorems.md) · [Semiconductor diodes](../subjects/eec/chapter-04-semiconductor-diodes.md)
+    [Open subject](../subjects/eec/index.md) · [Board questions & suggestion](../subjects/eec/board-question-suggestion.md) · [Shortcut basics](../subjects/eec/shortcut-basics.md) · [Topic-wise solved](../subjects/eec/topicwise-solved.md) · [AC fundamentals](../subjects/eec/chapter-01-ac-fundamentals.md)
 
 -   **Electrical and Electronic Circuit Lab**
 
@@ -75,7 +75,7 @@ Find study notes, chapter guides, laboratory materials and revision resources in
 
     <span class="library-tags" data-subject="physics" data-type="subject chapter revision" data-search="electrostatics current electricity magnetism induction physics">510207 · Subject notes</span>
 
-    [Open subject](../subjects/phy/index.md) · [Electrostatics](../subjects/phy/chapter-01-electrostatics-and-capacitance.md) · [Electric current](../subjects/phy/chapter-02-electric-current-and-circuits.md) · [Magnetic fields](../subjects/phy/chapter-03-magnetic-fields-and-force.md)
+    [Open subject](../subjects/phy/index.md) · [Board questions & suggestion](../subjects/phy/board-question-suggestion.md) · [Shortcut basics](../subjects/phy/shortcut-basics.md) · [Topic-wise solved](../subjects/phy/topicwise-solved.md) · [Electric current](../subjects/phy/chapter-02-electric-current-and-circuits.md)
 
 -   **English**
 
@@ -87,7 +87,7 @@ Find study notes, chapter guides, laboratory materials and revision resources in
 
     <span class="library-tags" data-subject="tools" data-type="tool" data-search="CGPA calculator grade scale syllabus past questions programming">Study tools and references</span>
 
-    [CGPA Calculator](cgpa-calculator.md) · [Grade Scale](grade-scale.md) · [Programming Hub](programming-hub.md) · [Question Resources](pyq-library.md) · [Academic Syllabus](../syllabus/index.md)
+    [CGPA Calculator](cgpa-calculator.md) · [Board Questions & Exam Suggestion](exam-suggestion.md) · [Question Resources](pyq-library.md) · [All PDFs Library](pdf-library.md) · [Academic Syllabus](../syllabus/index.md)
 
 </div>
 
