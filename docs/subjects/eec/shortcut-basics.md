@@ -1,10 +1,16 @@
 # Electrical and Electronic Circuit (EEC) (510203) — Shortcut Basics
 
-A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page.
+A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page, or download the PDF version below.
 
 **Study path:** [Board Questions & Exam Suggestion](board-question-suggestion.md) → [Shortcut Basics](shortcut-basics.md) → [Topic-wise Solved](topicwise-solved.md)
 
 **Suggested study order:** Chapter 3 → 4 → 6 → 7 → 8 → 2 → 1 → 5
+
+**Downloadable PDFs**
+
+- **All Chapter Board Questions** (8 pages, PDF) · [View PDF](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ download="EEC-510203-All-Chapter-Questions.pdf" }
+- **Shortcut Basics** (8 pages, PDF) · [View PDF](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ download="EEC-510203-Shortcut-Basics.pdf" }
+- **Topic-wise Solved** (5 pages, PDF) · [View PDF](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ download="EEC-510203-Topicwise-Solved.pdf" }
 
 ---
 

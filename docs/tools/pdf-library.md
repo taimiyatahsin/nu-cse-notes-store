@@ -13,8 +13,12 @@ A central collection of PDF notes created and added for the NU CSE Notes Store. 
 
 ### Structured Programming Language (510201)
 
-**Board questions & exam suggestion (read online)**
+**Board questions & exam suggestion PDFs**
 
+
+- **SPL (510201) — All Chapter Board Questions (20 pages)** · [View PDF](../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ download="SPL-510201-All-Chapter-Questions.pdf" }
+- **SPL (510201) — Shortcut Basics (12 pages)** · [View PDF](../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ download="SPL-510201-Shortcut-Basics.pdf" }
+- **SPL (510201) — Topic-wise Solved (8 pages)** · [View PDF](../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ download="SPL-510201-Topicwise-Solved.pdf" }
 
 Read online: [Board Questions & Exam Suggestion](../subjects/spl/board-question-suggestion.md) · [Shortcut Basics](../subjects/spl/shortcut-basics.md) · [Topic-wise Solved](../subjects/spl/topicwise-solved.md)
 
@@ -44,8 +48,12 @@ Read online: [Board Questions & Exam Suggestion](../subjects/spl/board-question-
 
 ### Electrical and Electronic Circuit (510203)
 
-**Board questions & exam suggestion (read online)**
+**Board questions & exam suggestion PDFs**
 
+
+- **EEC (510203) — All Chapter Board Questions (8 pages)** · [View PDF](../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ download="EEC-510203-All-Chapter-Questions.pdf" }
+- **EEC (510203) — Shortcut Basics (8 pages)** · [View PDF](../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ download="EEC-510203-Shortcut-Basics.pdf" }
+- **EEC (510203) — Topic-wise Solved (5 pages)** · [View PDF](../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ download="EEC-510203-Topicwise-Solved.pdf" }
 
 Read online: [Board Questions & Exam Suggestion](../subjects/eec/board-question-suggestion.md) · [Shortcut Basics](../subjects/eec/shortcut-basics.md) · [Topic-wise Solved](../subjects/eec/topicwise-solved.md)
 
@@ -67,8 +75,12 @@ Read online: [Board Questions & Exam Suggestion](../subjects/eec/board-question-
 
 ### Physics (510207)
 
-**Board questions & exam suggestion (read online)**
+**Board questions & exam suggestion PDFs**
 
+
+- **Physics (510207) — All Topic Board Questions (6 pages)** · [View PDF](../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ download="Physics-510207-All-Topic-Questions.pdf" }
+- **Physics (510207) — Shortcut Basics (5 pages)** · [View PDF](../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ download="Physics-510207-Shortcut-Basics.pdf" }
+- **Physics (510207) — Topic-wise Solved (4 pages)** · [View PDF](../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ download="Physics-510207-Topicwise-Solved.pdf" }
 
 Read online: [Board Questions & Exam Suggestion](../subjects/phy/board-question-suggestion.md) · [Shortcut Basics](../subjects/phy/shortcut-basics.md) · [Topic-wise Solved](../subjects/phy/topicwise-solved.md)
 

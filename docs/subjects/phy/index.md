@@ -103,10 +103,11 @@ For examination scope, follow the syllabus and instructions confirmed by your de
 - [Board Questions & Exam Suggestion](board-question-suggestion.md) — Topics 1–4 grouped into question types, with must-do derivations, calculations and duplicate topics.
 - [Shortcut Basics](shortcut-basics.md) — basics, formulas and must-do questions for every topic.
 - [Topic-wise Solved](topicwise-solved.md) — one model solution per question type.
+- PDFs: [All Topic Board Questions](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } · [Shortcut Basics](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
 
 Suggested study order: **Topic 1 → 2 → 3 → 4**. Note the scope distinction above: confirm with your teacher whether Topic 1 (electrostatics and capacitance) is examinable in your session. No question is guaranteed.
 
 ## My PDF Notes
 
-Board-question, shortcut and solved pages for this subject are linked above. PDF versions will be added to the [All PDFs Library](../../tools/pdf-library.md).
+Board-question, shortcut and solved PDFs for this subject are linked above and in the [All PDFs Library](../../tools/pdf-library.md).
 

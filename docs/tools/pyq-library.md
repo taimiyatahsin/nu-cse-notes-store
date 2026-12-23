@@ -10,6 +10,7 @@ This page collects question-paper resources currently linked in the Notes Store.
 
 - [Board Questions & Exam Suggestion](../subjects/spl/board-question-suggestion.md) — 210 listed questions (Chapters 1–12) grouped into types, with must-do questions and a suggested study order.
 - [Shortcut Basics](../subjects/spl/shortcut-basics.md) · [Topic-wise Solved](../subjects/spl/topicwise-solved.md)
+- PDFs: [All Chapter Board Questions](../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Shortcut Basics](../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
 
 **External paper copies and question banks**
 
@@ -36,6 +37,7 @@ Related notes: [Calculus syllabus and chapter notes](../subjects/cal/index.md).
 
 - [Board Questions & Exam Suggestion](../subjects/eec/board-question-suggestion.md) — Chapters 1–8 grouped into types, with must-do questions, duplicate topics and a suggested study order.
 - [Shortcut Basics](../subjects/eec/shortcut-basics.md) · [Topic-wise Solved](../subjects/eec/topicwise-solved.md)
+- PDFs: [All Chapter Board Questions](../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank } · [Shortcut Basics](../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
 
 Related notes: [EEC syllabus and chapter notes](../subjects/eec/index.md).
 
@@ -43,6 +45,7 @@ Related notes: [EEC syllabus and chapter notes](../subjects/eec/index.md).
 
 - [Board Questions & Exam Suggestion](../subjects/phy/board-question-suggestion.md) — Topics 1–4 grouped into types, with must-do derivations and calculations.
 - [Shortcut Basics](../subjects/phy/shortcut-basics.md) · [Topic-wise Solved](../subjects/phy/topicwise-solved.md)
+- PDFs: [All Topic Board Questions](../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } · [Shortcut Basics](../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
 
 Related notes: [Physics syllabus and chapter notes](../subjects/phy/index.md). Confirm with your teacher whether Topic 1 (electrostatics and capacitance) is examinable in your session.
 

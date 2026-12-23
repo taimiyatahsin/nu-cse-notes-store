@@ -1,10 +1,16 @@
 # Structured Programming Language (SPL) (510201) — Shortcut Basics
 
-A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page.
+A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page, or download the PDF version below.
 
 **Study path:** [Board Questions & Exam Suggestion](board-question-suggestion.md) → [Shortcut Basics](shortcut-basics.md) → [Topic-wise Solved](topicwise-solved.md)
 
 **Suggested study order:** Chapter 4 → 5 → 8 → 6 → 11 → 7 → 9 → 10 → 12 → 1 → 2 → 3
+
+**Downloadable PDFs**
+
+- **All Chapter Board Questions** (20 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ download="SPL-510201-All-Chapter-Questions.pdf" }
+- **Shortcut Basics** (12 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ download="SPL-510201-Shortcut-Basics.pdf" }
+- **Topic-wise Solved** (8 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ download="SPL-510201-Topicwise-Solved.pdf" }
 
 ---
 

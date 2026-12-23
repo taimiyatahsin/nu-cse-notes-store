@@ -90,6 +90,7 @@ C Programming Language.
 - [Board Questions & Exam Suggestion](board-question-suggestion.md) — 210 listed questions (Chapters 1–12) grouped into types, with must-do questions, duplicate topics and a suggested study order.
 - [Shortcut Basics](shortcut-basics.md) — basics, template code and must-do questions for every chapter.
 - [Topic-wise Solved](topicwise-solved.md) — one model solution per question type, with logic, code and dry run.
+- PDFs: [All Chapter Board Questions](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Shortcut Basics](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
 
 Suggested study order for limited time: **Chapter 4 → 5 → 8 → 6 → 11 → 7 → 9 → 10 → 12 → 1 → 2 → 3**. Priority reflects repetition/recency in the compiled lists; no question is guaranteed.
 
@@ -125,4 +126,4 @@ Suggested study order for limited time: **Chapter 4 → 5 → 8 → 6 → 11 →
 
 ## My PDF Notes
 
-Board-question, shortcut and solved pages for this subject are linked above. PDF versions will be added to the [All PDFs Library](../../tools/pdf-library.md). For additional PDFs, upload files to `docs/pdfs/semester-1/spl/` in the repository, then add their links to the library.
+Board-question, shortcut and solved PDFs for this subject are linked above and in the [All PDFs Library](../../tools/pdf-library.md). For additional PDFs, upload files to `docs/pdfs/semester-1/spl/` in the repository, then add their links to the library.

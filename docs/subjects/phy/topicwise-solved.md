@@ -6,6 +6,12 @@ One model solution for each question type. Learn the type once, then solve every
 
 **Suggested study order:** Topic 1 → 2 → 3 → 4
 
+**Downloadable PDFs**
+
+- **All Topic Board Questions** (6 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ download="Physics-510207-All-Topic-Questions.pdf" }
+- **Shortcut Basics** (5 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ download="Physics-510207-Shortcut-Basics.pdf" }
+- **Topic-wise Solved** (4 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ download="Physics-510207-Topicwise-Solved.pdf" }
+
 ---
 
 **How to study:** first the definition, then the diagram, then the derivation or calculation. In a calculation, write the formula, substitute the values, and give the answer with its unit.

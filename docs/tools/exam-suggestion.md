@@ -4,7 +4,7 @@ description: "Board-question checklists, exam suggestions, shortcut basics and t
 
 # Board Questions & Exam Suggestion
 
-One place for the first-semester board-question material: chapter/topic-wise question checklists grouped into **types**, must-do questions, shortcut basics, topic-wise solved model answers.
+One place for the first-semester board-question material: chapter/topic-wise question checklists grouped into **types**, must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
 
 ## How to use this suggestion
 
@@ -42,8 +42,12 @@ One place for the first-semester board-question material: chapter/topic-wise que
 
 </div>
 
-## PDF versions
+## Downloadable PDFs
 
-PDF versions of the board-question, shortcut and solved material for SPL, EEC and Physics will be added to the [All PDFs Library](pdf-library.md). Until then, read everything online on the subject pages above — the online pages contain the same suggestion, shortcut and solved content in searchable form.
+All nine PDFs are also listed with view/download links in the [All PDFs Library](pdf-library.md), and on each subject's suggestion page:
+
+- **SPL:** [All Chapter Board Questions](../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } (20 pages) · [Shortcut Basics](../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } (12 pages) · [Topic-wise Solved](../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank } (8 pages)
+- **EEC:** [All Chapter Board Questions](../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank } (8 pages) · [Shortcut Basics](../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank } (8 pages) · [Topic-wise Solved](../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank } (5 pages)
+- **Physics:** [All Topic Board Questions](../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } (6 pages) · [Shortcut Basics](../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } (5 pages) · [Topic-wise Solved](../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank } (4 pages)
 
 For original paper copies and external question banks, see the [Previous Year Questions (PYQ) Library](pyq-library.md).

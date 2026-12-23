@@ -1,10 +1,16 @@
 # Physics (510207) — Shortcut Basics
 
-A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page.
+A shortcut revision note that clears the basics of every chapter/topic before you attempt board questions. Read it on this page, or download the PDF version below.
 
 **Study path:** [Board Questions & Exam Suggestion](board-question-suggestion.md) → [Shortcut Basics](shortcut-basics.md) → [Topic-wise Solved](topicwise-solved.md)
 
 **Suggested study order:** Topic 1 → 2 → 3 → 4
+
+**Downloadable PDFs**
+
+- **All Topic Board Questions** (6 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ download="Physics-510207-All-Topic-Questions.pdf" }
+- **Shortcut Basics** (5 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ download="Physics-510207-Shortcut-Basics.pdf" }
+- **Topic-wise Solved** (4 pages, PDF) · [View PDF](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ download="Physics-510207-Topicwise-Solved.pdf" }
 
 ---
 

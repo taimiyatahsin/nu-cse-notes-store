@@ -84,7 +84,7 @@ The subject directory includes all seven subjects. Choose a course to see its av
 
 - **Board Questions & Exam Suggestion**
 
-  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics and topic-wise solved model answers.
+  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
 
   [Open exam suggestion](tools/exam-suggestion.md) · [Question resources](tools/pyq-library.md)
 

@@ -166,10 +166,11 @@ The eight core topic groups above match the cited Session 2017–2018 course out
 - [Board Questions & Exam Suggestion](board-question-suggestion.md) — Chapters 1–8 grouped into question types, with must-do questions, duplicate topics and diagram/formula requirements.
 - [Shortcut Basics](shortcut-basics.md) — basics, formulas and must-do questions for every chapter.
 - [Topic-wise Solved](topicwise-solved.md) — one model answer per question type.
+- PDFs: [All Chapter Board Questions](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank } · [Shortcut Basics](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
 
 Suggested study order for limited time: **Chapter 3 → 4 → 6 → 7 → 8 → 2 → 1 → 5** (Chapter 5 last, because most of it duplicates Chapter 4). Priority reflects repetition/recency in the compiled lists; no question is guaranteed.
 
 ## My PDF Notes
 
-Board-question, shortcut and solved pages for this subject are linked above. PDF versions will be added to the [All PDFs Library](../../tools/pdf-library.md).
+Board-question, shortcut and solved PDFs for this subject are linked above and in the [All PDFs Library](../../tools/pdf-library.md).
 
