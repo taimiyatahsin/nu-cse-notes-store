@@ -10,7 +10,9 @@ All first-semester PDFs in one place, grouped by subject. Open a file in your br
 ## Subjects
 
 
-### Structured Programming Language (510201) {#spl-pdfs}
+<details class="semester-toggle" markdown>
+<summary><strong>Structured Programming Language (510201) — tap to open</strong></summary>
+
 
 **Board questions & exam suggestion PDFs**
 
@@ -45,7 +47,11 @@ Read online: [Board Questions & Exam Suggestion](../spl/board-question-suggestio
 - **SPL – Chapter 01** · [View PDF](../spl/SPL-Chapter-01.pdf){ target="_blank" } · [Download PDF](../spl/SPL-Chapter-01.pdf){ download="SPL-Chapter-01.pdf" }
 - **SPL – Chapter 02** · [View PDF](../spl/SPL-Chapter-02.pdf){ target="_blank" } · [Download PDF](../spl/SPL-Chapter-02.pdf){ download="SPL-Chapter-02.pdf" }
 
-### Electrical and Electronic Circuit (510203) {#eec-pdfs}
+</details>
+
+<details class="semester-toggle" markdown>
+<summary><strong>Electrical and Electronic Circuit (510203) — tap to open</strong></summary>
+
 
 **Board questions & exam suggestion PDFs**
 
@@ -60,7 +66,11 @@ Read online: [Board Questions & Exam Suggestion](../eec/board-question-suggestio
 
 - **EEC Kit** · [View PDF](../../pdfs/semester-1/eec/EEC-Kit-GitHub.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eec/EEC-Kit-GitHub.pdf){ download="EEC-Kit-GitHub.pdf" }
 
-### Calculus (510205)
+</details>
+
+<details class="semester-toggle" markdown>
+<summary><strong>Calculus (510205) — tap to open</strong></summary>
+
 
 **Uploaded Calculus resources (7 PDFs)**
 
@@ -72,7 +82,11 @@ Read online: [Board Questions & Exam Suggestion](../eec/board-question-suggestio
 - **M1 C10 BASIC F_260917_204531** · [View PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ download="M1 C10 BASIC F_260917_204531.pdf" }
 - **TRIGONMETRY Sheet final cor_260917_204630** · [View PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ download="TRIGONMETRY Sheet final cor_260917_204630.pdf" }
 
-### Physics (510207) {#physics-pdfs}
+</details>
+
+<details class="semester-toggle" markdown>
+<summary><strong>Physics (510207) — tap to open</strong></summary>
+
 
 **Board questions & exam suggestion PDFs**
 
@@ -90,7 +104,11 @@ Read online: [Board Questions & Exam Suggestion](../phy/board-question-suggestio
 - **Physics – Chapter 3: Magnetic Field & Force on Current** · [View PDF](../../pdfs/semester-1/physics/chapter_3_260917_205238.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/physics/chapter_3_260917_205238.pdf){ download="chapter_3_260917_205238.pdf" }
 - **Physics – Chapter 4: Magnetic Materials and Related Topics** · [View PDF](../../pdfs/semester-1/physics/chapter_4_phy_compressed.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/physics/chapter_4_phy_compressed.pdf){ download="chapter_4_phy_compressed.pdf" }
 
-### English (510209)
+</details>
+
+<details class="semester-toggle" markdown>
+<summary><strong>English (510209) — tap to open</strong></summary>
+
 
 **Uploaded English resources (13 PDFs)**
 
@@ -114,3 +132,4 @@ Read online: [Board Questions & Exam Suggestion](../phy/board-question-suggestio
 
 *This library contains student-created study materials. Check course scope and academic requirements against the syllabus confirmed by your department.*
 
+</details>
