@@ -1,6 +1,8 @@
-# NU CSE Notes Store
-
-A structured collection of study notes, course references and practical tools for the National University CSE programme.
+---
+hide:
+  - navigation
+  - toc
+---
 
 <div class="portal-hero" markdown>
 <p class="eyebrow">YOUR NU CSE COMPANION · ALL 8 SEMESTERS</p>
