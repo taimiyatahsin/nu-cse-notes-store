@@ -105,37 +105,37 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 
 <div class="grid cards toolkit-cards" markdown>
 
--   **CGPA Calculator**
+-   :material-calculator-variant-outline: **CGPA Calculator**
 
     Semester GPA and cumulative CGPA from credits and grade points.
 
     [Open calculator](tools/cgpa-calculator.md)
 
--   **Programming Hub**
+-   :material-code-braces: **Programming Hub**
 
     C programming concepts with worked examples to practise.
 
     [Open programming hub](tools/programming-hub.md)
 
--   **Exam Suggestion**
+-   :material-target: **Exam Suggestion**
 
     Board-question checklists, types, must-do questions and PDFs.
 
     [Open exam suggestion](tools/exam-suggestion.md)
 
--   **Formula Sheets**
+-   :material-function-variant: **Formula Sheets**
 
     Quick references for Calculus, Physics and EEC.
 
     [View formula sheets](tools/formula-sheets.md)
 
--   **Notes Library**
+-   :material-notebook-outline: **Notes Library**
 
     Search and filter notes, lab materials and revision guides.
 
     [Browse notes](tools/notes-library.md)
 
--   **Study Dashboard**
+-   :material-view-dashboard-outline: **Study Dashboard**
 
     Saved pages and your own reading progress in one place.
 

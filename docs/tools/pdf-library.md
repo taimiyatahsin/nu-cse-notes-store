@@ -7,7 +7,7 @@ description: "Browse personal PDF notes for NU CSE first-semester subjects and l
 
 # All PDFs Library
 
-A central collection of PDF notes created and added for the NU CSE Notes Store. PDFs are grouped by semester and subject. Open a file in your browser or download a copy for offline study.
+[PDF Library — Semester 1](../subjects/semester-1/pdf-library.md){ .md-button .md-button--primary }
 
 ## Start here — exam suggestion PDFs
 
