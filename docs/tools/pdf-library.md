@@ -9,9 +9,18 @@ description: "Browse personal PDF notes for NU CSE first-semester subjects and l
 
 A central collection of PDF notes created and added for the NU CSE Notes Store. PDFs are grouped by semester and subject. Open a file in your browser or download a copy for offline study.
 
+## Start here — exam suggestion PDFs
+
+Looking for the board-question, shortcut or solved PDFs? Jump straight to your subject:
+
+[SPL PDFs](#spl-pdfs){ .md-button .md-button--primary }
+[EEC PDFs](#eec-pdfs){ .md-button }
+[Physics PDFs](#physics-pdfs){ .md-button }
+[Exam suggestion hub](exam-suggestion.md){ .md-button }
+
 ## First Semester
 
-### Structured Programming Language (510201)
+### Structured Programming Language (510201) {#spl-pdfs}
 
 **Board questions & exam suggestion PDFs**
 
@@ -46,7 +55,7 @@ Read online: [Board Questions & Exam Suggestion](../subjects/spl/board-question-
 - **SPL – Chapter 01** · [View PDF](../subjects/spl/SPL-Chapter-01.pdf){ target=_blank } · [Download PDF](../subjects/spl/SPL-Chapter-01.pdf){ download="SPL-Chapter-01.pdf" }
 - **SPL – Chapter 02** · [View PDF](../subjects/spl/SPL-Chapter-02.pdf){ target=_blank } · [Download PDF](../subjects/spl/SPL-Chapter-02.pdf){ download="SPL-Chapter-02.pdf" }
 
-### Electrical and Electronic Circuit (510203)
+### Electrical and Electronic Circuit (510203) {#eec-pdfs}
 
 **Board questions & exam suggestion PDFs**
 
@@ -73,7 +82,7 @@ Read online: [Board Questions & Exam Suggestion](../subjects/eec/board-question-
 - **M1 C10 BASIC F_260917_204531** · [View PDF](../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ download="M1 C10 BASIC F_260917_204531.pdf" }
 - **TRIGONMETRY Sheet final cor_260917_204630** · [View PDF](../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ download="TRIGONMETRY Sheet final cor_260917_204630.pdf" }
 
-### Physics (510207)
+### Physics (510207) {#physics-pdfs}
 
 **Board questions & exam suggestion PDFs**
 

@@ -9,9 +9,47 @@ A structured collection of study notes, course references and practical tools fo
 
 Find course notes, worked examples, programming exercises and reference tools in one place. Start with a subject or search for a topic.
 
-[First Semester Subjects](subjects/semester-1/index.md){ .md-button .md-button--primary }
-[Browse Study Resources](tools/notes-library.md){ .md-button }
-[View Syllabus](syllabus/index.md){ .md-button }
+[Exam Suggestion PDFs](tools/exam-suggestion.md){ .md-button .md-button--primary }
+[First Semester Subjects](subjects/semester-1/index.md){ .md-button }
+[All PDFs Library](tools/pdf-library.md){ .md-button }
+</div>
+
+## Exam PDFs — one tap
+
+Board-question, shortcut and solved PDFs for the January exams. Tap a PDF to open it; no need to search through folders.
+
+<div class="grid cards" markdown>
+
+-   **SPL (510201)**
+
+    [All Chapter Board Questions · 20 pages](pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank }
+
+    [Shortcut Basics · 12 pages](pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank }
+
+    [Topic-wise Solved · 8 pages](pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read suggestion online](subjects/spl/board-question-suggestion.md)
+
+-   **EEC (510203)**
+
+    [All Chapter Board Questions · 8 pages](pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank }
+
+    [Shortcut Basics · 8 pages](pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank }
+
+    [Topic-wise Solved · 5 pages](pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read suggestion online](subjects/eec/board-question-suggestion.md)
+
+-   **Physics (510207)**
+
+    [All Topic Board Questions · 6 pages](pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank }
+
+    [Shortcut Basics · 5 pages](pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank }
+
+    [Topic-wise Solved · 4 pages](pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read suggestion online](subjects/phy/board-question-suggestion.md)
+
 </div>
 
 ## First semester
