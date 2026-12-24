@@ -14,6 +14,16 @@ Notes, board questions, exam suggestions, PDFs and study tools for NU CSE studen
 [Pick your semester](#pick-your-semester){ .md-button .md-button--primary }
 [All PDFs Library](tools/pdf-library.md){ .md-button }
 [Academic toolkit](#your-academic-toolkit){ .md-button }
+
+<div class="hero-stage" aria-hidden="true">
+<span class="stage-card sc1">Semester 1</span>
+<span class="stage-card sc2">SPL · 510201</span>
+<span class="stage-card sc3">EEC · 510203</span>
+<span class="stage-card sc4">Physics · 510207</span>
+<span class="stage-card sc5">Board Questions</span>
+<span class="stage-card sc6">Shortcut Basics</span>
+<span class="stage-ring"></span>
+</div>
 </div>
 
 ## Find it fast
