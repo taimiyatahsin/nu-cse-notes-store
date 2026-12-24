@@ -135,45 +135,13 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 <details class="semester-toggle" markdown>
 <summary><strong>First semester subjects — tap to open</strong></summary>
 
-
-<div class="grid cards" markdown>
-
-- **Structured Programming Language (510201)**
-
-
-  [Open SPL](subjects/spl/index.md)
-
-- **SPL Laboratory (510202)**
-
-
-  [Open SPL Lab](subjects/spl-lab/index.md)
-
-- **Electrical and Electronic Circuits (510203)**
-
-
-  [Open EEC](subjects/eec/index.md)
-
-- **EEC Laboratory (510204)**
-
-
-  [Open EEC Lab](subjects/eec-lab/index.md)
-
-- **Calculus (510205)**
-
-
-  [Open Calculus](subjects/cal/index.md)
-
-- **Physics (510207)**
-
-
-  [Open Physics](subjects/phy/index.md)
-
-- **English (510209)**
-
-
-  [Open English](subjects/eng/index.md)
-
-</div>
+1. [Structured Programming Language (510201)](subjects/spl/index.md)
+2. [SPL Laboratory (510202)](subjects/spl-lab/index.md)
+3. [Electrical and Electronic Circuits (510203)](subjects/eec/index.md)
+4. [EEC Laboratory (510204)](subjects/eec-lab/index.md)
+5. [Calculus (510205)](subjects/cal/index.md)
+6. [Physics (510207)](subjects/phy/index.md)
+7. [English (510209)](subjects/eng/index.md)
 
 [View the complete First Semester directory](subjects/semester-1/index.md)
 
