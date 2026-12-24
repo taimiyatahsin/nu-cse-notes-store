@@ -53,7 +53,7 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 ## Find it fast
 
 [Semester 1](subjects/semester-1/index.md){ .md-button .md-button--primary }
-[PDF Library — Semester 1](subjects/semester-1/pdf-library.md){ .md-button }
+[PDF Library](tools/pdf-library.md){ .md-button }
 [Exam Suggestion](tools/exam-suggestion.md){ .md-button }
 [CGPA Calculator](tools/cgpa-calculator.md){ .md-button }
 [Formula Sheets](tools/formula-sheets.md){ .md-button }
