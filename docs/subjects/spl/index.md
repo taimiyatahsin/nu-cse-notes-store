@@ -66,11 +66,11 @@ C Programming Language.
 
 ### Chapter 01: Introduction to C Programming
 - [📖 Read Chapter 01](chapter-01.md)
-- [View PDF](SPL-Chapter-01.pdf){ target=_blank } · [Download PDF](SPL-Chapter-01.pdf){ download="SPL-Chapter-01.pdf" }
+- [View PDF](SPL-Chapter-01.pdf){ target="_blank" } · [Download PDF](SPL-Chapter-01.pdf){ download="SPL-Chapter-01.pdf" }
 
 ### Chapter 02: Variables, Data Types and Operators
 - [📖 Read Chapter 02](chapter-02.md)
-- [View PDF](SPL-Chapter-02.pdf){ target=_blank } · [Download PDF](SPL-Chapter-02.pdf){ download="SPL-Chapter-02.pdf" }
+- [View PDF](SPL-Chapter-02.pdf){ target="_blank" } · [Download PDF](SPL-Chapter-02.pdf){ download="SPL-Chapter-02.pdf" }
 
 ### Chapter 03: Input, Output, Decision Making and Looping
 - [📖 Read Chapter 03](chapter-03.md)
@@ -90,7 +90,7 @@ C Programming Language.
 - [Board Questions & Exam Suggestion](board-question-suggestion.md) — 210 listed questions (Chapters 1–12) grouped into types, with must-do questions, duplicate topics and a suggested study order.
 - [Shortcut Basics](shortcut-basics.md) — basics, template code and must-do questions for every chapter.
 - [Topic-wise Solved](topicwise-solved.md) — one model solution per question type, with logic, code and dry run.
-- PDFs: [All Chapter Board Questions](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Shortcut Basics](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Topic-wise Solved](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
+- PDFs: [All Chapter Board Questions](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target="_blank" } · [Shortcut Basics](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target="_blank" } · [Topic-wise Solved](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target="_blank" }
 
 Suggested study order for limited time: **Chapter 4 → 5 → 8 → 6 → 11 → 7 → 9 → 10 → 12 → 1 → 2 → 3**. Priority reflects repetition/recency in the compiled lists; no question is guaranteed.
 

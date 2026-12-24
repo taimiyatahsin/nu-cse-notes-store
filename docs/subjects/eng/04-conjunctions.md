@@ -29,4 +29,4 @@
 
 ## PDF resources
 
-- **General grammar reference:** [View English Grammar & Composition — Md Edrich Molla](../../pdfs/semester-1/eng/English%20Grammar%20%26%20Composition%20-%20Md%20Edrich%20Molla.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/English%20Grammar%20%26%20Composition%20-%20Md%20Edrich%20Molla.pdf){ download="English Grammar & Composition - Md Edrich Molla.pdf" }
+- **General grammar reference:** [View English Grammar & Composition — Md Edrich Molla](../../pdfs/semester-1/eng/English%20Grammar%20%26%20Composition%20-%20Md%20Edrich%20Molla.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/English%20Grammar%20%26%20Composition%20-%20Md%20Edrich%20Molla.pdf){ download="English Grammar & Composition - Md Edrich Molla.pdf" }

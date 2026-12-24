@@ -130,9 +130,9 @@ Chapter-matched PDF links are included at the end of the relevant topic notes. T
 
 These uploaded resources cover topics outside the nine reported midterm chapters:
 
-- **Completing Sentence** · [View PDF](../../pdfs/semester-1/eng/Completing_sentence.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/Completing_sentence.pdf){ download="Completing_sentence.pdf" }
-- **Idiom and Phrases — MD Edrich Molla** · [View PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ download="Idiom and Phrases by MD EDRICH MOLLA .pdf" }
-- **WH Question** · [View PDF](../../pdfs/semester-1/eng/WH_question.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/WH_question.pdf){ download="WH_question.pdf" }
+- **Completing Sentence** · [View PDF](../../pdfs/semester-1/eng/Completing_sentence.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/Completing_sentence.pdf){ download="Completing_sentence.pdf" }
+- **Idiom and Phrases — MD Edrich Molla** · [View PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ download="Idiom and Phrases by MD EDRICH MOLLA .pdf" }
+- **WH Question** · [View PDF](../../pdfs/semester-1/eng/WH_question.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/WH_question.pdf){ download="WH_question.pdf" }
 
 [Browse the full English PDF library](../../tools/pdf-library.md#english-510209) for all uploaded English resources.
 

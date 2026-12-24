@@ -8,9 +8,9 @@ Chapter/topic-wise board-question checklist grouped into question **types**, wit
 
 **Downloadable PDFs**
 
-- **All Chapter Board Questions** (20 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ download="SPL-510201-All-Chapter-Questions.pdf" }
-- **Shortcut Basics** (12 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ download="SPL-510201-Shortcut-Basics.pdf" }
-- **Topic-wise Solved** (8 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ download="SPL-510201-Topicwise-Solved.pdf" }
+- **All Chapter Board Questions** (20 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ download="SPL-510201-All-Chapter-Questions.pdf" }
+- **Shortcut Basics** (12 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ download="SPL-510201-Shortcut-Basics.pdf" }
+- **Topic-wise Solved** (8 pages, PDF) · [View PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ download="SPL-510201-Topicwise-Solved.pdf" }
 
 ---
 

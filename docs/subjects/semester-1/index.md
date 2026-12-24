@@ -24,11 +24,11 @@ All subjects together:
 
     `510201` · SPL
 
-    [1 · Board Questions — 20 pages](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank }
+    [1 · Board Questions — 20 pages](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target="_blank" }
 
-    [2 · Shortcut Basics — 12 pages](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank }
+    [2 · Shortcut Basics — 12 pages](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target="_blank" }
 
-    [3 · Topic-wise Solved — 8 pages](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
+    [3 · Topic-wise Solved — 8 pages](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target="_blank" }
 
     [Read the SPL suggestion online](../spl/board-question-suggestion.md)
 
@@ -36,11 +36,11 @@ All subjects together:
 
     `510203` · EEC
 
-    [1 · Board Questions — 8 pages](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank }
+    [1 · Board Questions — 8 pages](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target="_blank" }
 
-    [2 · Shortcut Basics — 8 pages](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank }
+    [2 · Shortcut Basics — 8 pages](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target="_blank" }
 
-    [3 · Topic-wise Solved — 5 pages](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
+    [3 · Topic-wise Solved — 5 pages](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target="_blank" }
 
     [Read the EEC suggestion online](../eec/board-question-suggestion.md)
 
@@ -48,11 +48,11 @@ All subjects together:
 
     `510207`
 
-    [1 · Board Questions — 6 pages](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank }
+    [1 · Board Questions — 6 pages](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target="_blank" }
 
-    [2 · Shortcut Basics — 5 pages](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank }
+    [2 · Shortcut Basics — 5 pages](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target="_blank" }
 
-    [3 · Topic-wise Solved — 4 pages](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
+    [3 · Topic-wise Solved — 4 pages](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target="_blank" }
 
     [Read the Physics suggestion online](../phy/board-question-suggestion.md)
 

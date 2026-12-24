@@ -39,5 +39,5 @@ A Student
 
 ## PDF resources
 
-- **Job letter:** [View PDF](../../pdfs/semester-1/eng/job_letter.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/job_letter.pdf){ download="job_letter.pdf" }
-- **Letter-writing reference:** [View PDF](../../pdfs/semester-1/eng/letter_writting.pdf){ target=_blank } · [Download PDF](../../pdfs/semester-1/eng/letter_writting.pdf){ download="letter_writting.pdf" }
+- **Job letter:** [View PDF](../../pdfs/semester-1/eng/job_letter.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/job_letter.pdf){ download="job_letter.pdf" }
+- **Letter-writing reference:** [View PDF](../../pdfs/semester-1/eng/letter_writting.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/letter_writting.pdf){ download="letter_writting.pdf" }
