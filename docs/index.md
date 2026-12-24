@@ -9,7 +9,7 @@ hide:
 
 ## Every semester. Every PDF. One place.
 
-Notes, board questions, exam suggestions, PDFs and study tools for NU CSE students — organised semester by semester, so you always know where to start.
+Notes, board questions and PDFs for NU CSE students.
 
 [Pick your semester](#pick-your-semester){ .md-button .md-button--primary }
 [All PDFs Library](tools/pdf-library.md){ .md-button }
@@ -61,7 +61,6 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 
 ## Pick your semester
 
-One semester at a time. Semester 1 is live now; the rest open here as their notes and PDFs are added — same layout every time, so nothing gets lost.
 
 <div class="grid cards semester-cards" markdown>
 
@@ -73,37 +72,36 @@ One semester at a time. Semester 1 is live now; the rest open here as their note
 
 -   **02 · Year 1 — Semester 2 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 2](subjects/semester-2/index.md)
 
 -   **03 · Year 2 — Semester 3 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 3](subjects/semester-3/index.md)
 
 -   **04 · Year 2 — Semester 4 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 4](subjects/semester-4/index.md)
 
 -   **05 · Year 3 — Semester 5 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 5](subjects/semester-5/index.md)
 
 -   **06 · Year 3 — Semester 6 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 6](subjects/semester-6/index.md)
 
 -   **07 · Year 4 — Semester 7 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 7](subjects/semester-7/index.md)
 
 -   **08 · Year 4 — Semester 8 · Coming soon**
 
-    Notes, board questions and PDFs will be added here.
+    [Open Semester 8](subjects/semester-8/index.md)
 
 </div>
 
 ## Your academic toolkit
 
-Six everyday tools, one tap each.
 
 <div class="grid cards toolkit-cards" markdown>
 

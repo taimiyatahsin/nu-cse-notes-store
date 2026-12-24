@@ -4,9 +4,8 @@ description: "Calculate NU CSE semester GPA and cumulative CGPA using course cre
 
 # NU CSE CGPA Calculator
 
-Calculate each semester's GPA from course grades, save completed semesters, and track your cumulative CGPA. Use Course Grades for a course-by-course calculation or Quick CGPA when you already know a semester's GPA and total credits. The Semester 1 course list is based on the CSE syllabus published in the National University Professionals Syllabus Archive. Later-semester course lists are provisional reference data and should be checked against your department's current syllabus.
+Select your grades. Your GPA and CGPA update automatically.
 
-<p class="cgpa-start-here"><strong>Starting Semester 1?</strong> Your first-semester courses are ready below. Enter each original grade and, for a repeated course, its latest accepted result in the optional retake column. The latest result replaces the original in this estimate, while the course credit is counted once.</p>
 
 <div id="semester-cgpa-tool" class="semester-cgpa-tool">
   <div class="cgpa-top-actions"><button type="button" class="md-button md-button--primary cgpa-print-results">Export / Print Result (Save as PDF)</button></div>
@@ -29,7 +28,7 @@ Calculate each semester's GPA from course grades, save completed semesters, and 
     <div id="cgpa-semester-panels">
       <section class="cgpa-semester-panel" data-panel="1" >
         <div class="cgpa-panel-heading">
-          <div><h2>Semester 1</h2><p>Course codes and credits are taken from NU's published CSE (Hon's) syllabus archive, effective from 2017–2018.</p></div>
+          <div><h2>Semester 1</h2></div>
           <span class="cgpa-progress" data-progress="1">0 grades selected</span>
         </div>
         <div class="cgpa-table-wrap">
