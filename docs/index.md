@@ -18,83 +18,89 @@ Notes, board questions, exam suggestions, PDFs and study tools for NU CSE studen
 
 ## Exam PDFs — one tap
 
-Board-question, shortcut and solved PDFs for the January exams. Tap a PDF to open it; no need to search through folders.
+January exam PDFs, subject by subject. Each subject has the same three PDFs in the same order.
 
 <div class="grid cards exam-pdf-cards" markdown>
 
--   **SPL (510201)**
+-   **Structured Programming Language**
 
-    [All Chapter Board Questions · 20 pages](pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank }
+    `510201` · SPL
 
-    [Shortcut Basics · 12 pages](pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank }
+    [1 · Board Questions — 20 pages](pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank }
 
-    [Topic-wise Solved · 8 pages](pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
+    [2 · Shortcut Basics — 12 pages](pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank }
 
-    [Read suggestion online](subjects/spl/board-question-suggestion.md)
+    [3 · Topic-wise Solved — 8 pages](pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
 
--   **EEC (510203)**
+    [Read the SPL suggestion online](subjects/spl/board-question-suggestion.md)
 
-    [All Chapter Board Questions · 8 pages](pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank }
+-   **Electrical and Electronic Circuits**
 
-    [Shortcut Basics · 8 pages](pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank }
+    `510203` · EEC
 
-    [Topic-wise Solved · 5 pages](pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
+    [1 · Board Questions — 8 pages](pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank }
 
-    [Read suggestion online](subjects/eec/board-question-suggestion.md)
+    [2 · Shortcut Basics — 8 pages](pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank }
 
--   **Physics (510207)**
+    [3 · Topic-wise Solved — 5 pages](pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
 
-    [All Topic Board Questions · 6 pages](pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank }
+    [Read the EEC suggestion online](subjects/eec/board-question-suggestion.md)
 
-    [Shortcut Basics · 5 pages](pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank }
+-   **Physics**
 
-    [Topic-wise Solved · 4 pages](pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
+    `510207`
 
-    [Read suggestion online](subjects/phy/board-question-suggestion.md)
+    [1 · Board Questions — 6 pages](pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank }
+
+    [2 · Shortcut Basics — 5 pages](pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank }
+
+    [3 · Topic-wise Solved — 4 pages](pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read the Physics suggestion online](subjects/phy/board-question-suggestion.md)
 
 </div>
 
 ## Your academic toolkit
 
-The everyday shortcuts — a little less searching, a little more studying.
+Six everyday tools, one tap each.
 
-<div class="grid cards" markdown>
+<div class="grid cards toolkit-cards" markdown>
 
-- **CGPA Calculator**
+-   **CGPA Calculator**
 
-  Calculate semester GPA and cumulative CGPA using course credits and grade points.
+    Semester GPA and cumulative CGPA from credits and grade points.
 
-  [Open calculator](tools/cgpa-calculator.md)
+    [Open calculator](tools/cgpa-calculator.md)
 
-- **Programming Hub**
+-   **Programming Hub**
 
-  Review C programming concepts and practise with examples.
+    C programming concepts with worked examples to practise.
 
-  [Open programming hub](tools/programming-hub.md)
+    [Open programming hub](tools/programming-hub.md)
 
-- **Board Questions & Exam Suggestion**
+-   **Exam Suggestion**
 
-  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
+    Board-question checklists, types, must-do questions and PDFs.
 
-  [Open exam suggestion](tools/exam-suggestion.md) · [Question resources](tools/pyq-library.md)
+    [Open exam suggestion](tools/exam-suggestion.md)
 
-- **Formula Sheets**
+-   **Formula Sheets**
 
-  Quick references for Calculus, Physics and Electrical and Electronic Circuits.
+    Quick references for Calculus, Physics and EEC.
 
-  [View formula sheets](tools/formula-sheets.md)
+    [View formula sheets](tools/formula-sheets.md)
 
-- **Notes Library**
+-   **Notes Library**
 
-  Search and filter published notes, lab materials and revision guides.
+    Search and filter notes, lab materials and revision guides.
 
-  [Browse notes](tools/notes-library.md)
+    [Browse notes](tools/notes-library.md)
 
-- **Study Dashboard**
+-   **Study Dashboard**
 
-  Revisit saved pages and track your own reading progress.
+    Saved pages and your own reading progress in one place.
 
-  [Open dashboard](tools/study-dashboard.md)
+    [Open dashboard](tools/study-dashboard.md)
 
 </div>
 
