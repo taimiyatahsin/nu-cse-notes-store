@@ -96,3 +96,7 @@ Keep every semester in the same layout so students always find things in one pla
 3. Put PDFs in `docs/pdfs/semester-<n>/<subject>/` and link them from the subject page, the exam suggestion hub and the All PDFs Library — view and download links, with page counts.
 4. Add the semester and its subjects to the `nav` in `mkdocs.yml`, and change its homepage semester card from "Coming soon" to a link.
 5. Run `mkdocs build --strict` before pushing; it must pass with no broken links.
+
+## Contributing
+
+Changes are made through pull requests: create a branch, open a PR, and merge it into `main`.
