@@ -3,11 +3,11 @@
 A structured collection of study notes, course references and practical tools for the National University CSE programme.
 
 <div class="portal-hero" markdown>
-<p class="eyebrow">COURSE MATERIALS · PROGRAMMING · STUDY TOOLS</p>
+<p class="eyebrow">YOUR NU CSE COMPANION · ALL 8 SEMESTERS</p>
 
-## Study by subject. Practise with purpose.
+## Every semester. Every PDF. One place.
 
-Find course notes, worked examples, programming exercises and reference tools in one place. Start with a subject or search for a topic.
+Notes, board questions, exam suggestions, PDFs and study tools for NU CSE students — organised semester by semester, so you always know where to start.
 
 [Exam Suggestion PDFs](tools/exam-suggestion.md){ .md-button .md-button--primary }
 [First Semester Subjects](subjects/semester-1/index.md){ .md-button }
@@ -49,6 +49,92 @@ Board-question, shortcut and solved PDFs for the January exams. Tap a PDF to ope
     [Topic-wise Solved · 4 pages](pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
 
     [Read suggestion online](subjects/phy/board-question-suggestion.md)
+
+</div>
+
+## Your academic toolkit
+
+The everyday shortcuts — a little less searching, a little more studying.
+
+<div class="grid cards" markdown>
+
+- **CGPA Calculator**
+
+  Calculate semester GPA and cumulative CGPA using course credits and grade points.
+
+  [Open calculator](tools/cgpa-calculator.md)
+
+- **Programming Hub**
+
+  Review C programming concepts and practise with examples.
+
+  [Open programming hub](tools/programming-hub.md)
+
+- **Board Questions & Exam Suggestion**
+
+  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
+
+  [Open exam suggestion](tools/exam-suggestion.md) · [Question resources](tools/pyq-library.md)
+
+- **Formula Sheets**
+
+  Quick references for Calculus, Physics and Electrical and Electronic Circuits.
+
+  [View formula sheets](tools/formula-sheets.md)
+
+- **Notes Library**
+
+  Search and filter published notes, lab materials and revision guides.
+
+  [Browse notes](tools/notes-library.md)
+
+- **Study Dashboard**
+
+  Revisit saved pages and track your own reading progress.
+
+  [Open dashboard](tools/study-dashboard.md)
+
+</div>
+
+## Pick your semester
+
+One semester at a time. Semester 1 is live now; the rest open here as their notes and PDFs are added — same layout every time, so nothing gets lost.
+
+<div class="grid cards semester-cards" markdown>
+
+-   **01 · Year 1 — Semester 1 · Available now**
+
+    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
+
+    [Explore Semester 1](subjects/semester-1/index.md)
+
+-   **02 · Year 1 — Semester 2 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **03 · Year 2 — Semester 3 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **04 · Year 2 — Semester 4 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **05 · Year 3 — Semester 5 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **06 · Year 3 — Semester 6 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **07 · Year 4 — Semester 7 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **08 · Year 4 — Semester 8 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
 
 </div>
 
@@ -103,78 +189,6 @@ The subject directory includes all seven subjects. Choose a course to see its av
 </div>
 
 [View the complete First Semester directory](subjects/semester-1/index.md)
-
-## Semesters
-
-One place for every semester, as materials are added. Semester 1 is live now; the rest will open here when their notes and PDFs are ready — no need to hunt through folders.
-
-<div class="grid cards semester-cards" markdown>
-
--   **Semester 1 — Available now**
-
-    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
-
-    [Open Semester 1](subjects/semester-1/index.md)
-
--   **Semester 2 — Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **Semester 3 — Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **Semester 4 — Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **Semesters 5–8 — Coming soon**
-
-    Later semesters will be added in the same layout, one card each as they open.
-
-</div>
-
-## Study tools
-
-<div class="grid cards" markdown>
-
-- **CGPA Calculator**
-
-  Calculate semester GPA and cumulative CGPA using course credits and grade points.
-
-  [Open calculator](tools/cgpa-calculator.md)
-
-- **Programming Hub**
-
-  Review C programming concepts and practise with examples.
-
-  [Open programming hub](tools/programming-hub.md)
-
-- **Board Questions & Exam Suggestion**
-
-  Chapter/topic-wise board-question checklists for SPL, EEC and Physics, grouped into types with must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
-
-  [Open exam suggestion](tools/exam-suggestion.md) · [Question resources](tools/pyq-library.md)
-
-- **Formula Sheets**
-
-  Quick references for Calculus, Physics and Electrical and Electronic Circuits.
-
-  [View formula sheets](tools/formula-sheets.md)
-
-- **Notes Library**
-
-  Search and filter published notes, lab materials and revision guides.
-
-  [Browse notes](tools/notes-library.md)
-
-- **Study Dashboard**
-
-  Revisit saved pages and track your own reading progress.
-
-  [Open dashboard](tools/study-dashboard.md)
-
-</div>
 
 ## Official university links
 
