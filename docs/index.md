@@ -104,6 +104,36 @@ The subject directory includes all seven subjects. Choose a course to see its av
 
 [View the complete First Semester directory](subjects/semester-1/index.md)
 
+## Semesters
+
+One place for every semester, as materials are added. Semester 1 is live now; the rest will open here when their notes and PDFs are ready — no need to hunt through folders.
+
+<div class="grid cards semester-cards" markdown>
+
+-   **Semester 1 — Available now**
+
+    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
+
+    [Open Semester 1](subjects/semester-1/index.md)
+
+-   **Semester 2 — Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **Semester 3 — Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **Semester 4 — Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **Semesters 5–8 — Coming soon**
+
+    Later semesters will be added in the same layout, one card each as they open.
+
+</div>
+
 ## Study tools
 
 <div class="grid cards" markdown>

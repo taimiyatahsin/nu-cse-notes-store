@@ -86,3 +86,13 @@ The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the MkDocs 
 ## Disclaimer
 
 For authoritative academic information, use National University notices and the syllabus or examination instructions confirmed by your department.
+
+## Adding a new semester
+
+Keep every semester in the same layout so students always find things in one place:
+
+1. Create `docs/subjects/semester-<n>/index.md` as the semester overview, listing each subject with its course code.
+2. Give each subject its own folder under `docs/subjects/` with an `index.md` overview; add `board-question-suggestion.md`, `shortcut-basics.md` and `topicwise-solved.md` when exam material exists.
+3. Put PDFs in `docs/pdfs/semester-<n>/<subject>/` and link them from the subject page, the exam suggestion hub and the All PDFs Library — view and download links, with page counts.
+4. Add the semester and its subjects to the `nav` in `mkdocs.yml`, and change its homepage semester card from "Coming soon" to a link.
+5. Run `mkdocs build --strict` before pushing; it must pass with no broken links.

@@ -942,3 +942,11 @@
   .md-typeset .exam-pdf-cards > ul > li > p > a { padding: .7rem .8rem; }
   .md-typeset .portal-hero .md-button { display: block; text-align: center; margin-right: 0; }
 }
+
+/* Semester roadmap cards */
+.md-typeset .semester-cards > ul > li:first-child {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 10px 26px rgba(37,166,184,.14);
+}
+.md-typeset .semester-cards > ul > li:not(:first-child) { opacity: .72; }
+.md-typeset .semester-cards > ul > li > p:first-child { font-size: 1.02em; }
