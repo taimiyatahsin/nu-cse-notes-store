@@ -2,6 +2,52 @@
 
 Welcome to the NU CSE First Semester study area. This page is the central directory for **all seven first-semester subjects**. Choose a subject below to open its notes, syllabus topics, revision materials and available resources.
 
+## Exam PDFs — Semester 1
+
+Semester 1 exam PDFs, subject by subject. Each subject has the same three PDFs in the same order.
+
+<div class="grid cards exam-pdf-cards" markdown>
+
+-   **Structured Programming Language**
+
+    `510201` · SPL
+
+    [1 · Board Questions — 20 pages](../../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target=_blank }
+
+    [2 · Shortcut Basics — 12 pages](../../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target=_blank }
+
+    [3 · Topic-wise Solved — 8 pages](../../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read the SPL suggestion online](../spl/board-question-suggestion.md)
+
+-   **Electrical and Electronic Circuits**
+
+    `510203` · EEC
+
+    [1 · Board Questions — 8 pages](../../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target=_blank }
+
+    [2 · Shortcut Basics — 8 pages](../../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target=_blank }
+
+    [3 · Topic-wise Solved — 5 pages](../../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read the EEC suggestion online](../eec/board-question-suggestion.md)
+
+-   **Physics**
+
+    `510207`
+
+    [1 · Board Questions — 6 pages](../../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target=_blank }
+
+    [2 · Shortcut Basics — 5 pages](../../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target=_blank }
+
+    [3 · Topic-wise Solved — 4 pages](../../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target=_blank }
+
+    [Read the Physics suggestion online](../phy/board-question-suggestion.md)
+
+</div>
+
+## Subjects
+
 <div class="grid cards" markdown>
 
 -   :material-code-braces: **Structured Programming Language (SPL)**
