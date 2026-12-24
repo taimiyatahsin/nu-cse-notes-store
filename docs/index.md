@@ -16,6 +16,57 @@ Notes, board questions, exam suggestions, PDFs and study tools for NU CSE studen
 [Academic toolkit](#your-academic-toolkit){ .md-button }
 </div>
 
+## Find it fast
+
+[Semester 1](subjects/semester-1/index.md){ .md-button .md-button--primary }
+[PDF Library — Semester 1](subjects/semester-1/pdf-library.md){ .md-button }
+[Exam Suggestion](tools/exam-suggestion.md){ .md-button }
+[CGPA Calculator](tools/cgpa-calculator.md){ .md-button }
+[Formula Sheets](tools/formula-sheets.md){ .md-button }
+[All PDFs](tools/pdf-library.md){ .md-button }
+
+## Pick your semester
+
+One semester at a time. Semester 1 is live now; the rest open here as their notes and PDFs are added — same layout every time, so nothing gets lost.
+
+<div class="grid cards semester-cards" markdown>
+
+-   **01 · Year 1 — Semester 1 · Available now**
+
+    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
+
+    [Explore Semester 1](subjects/semester-1/index.md)
+
+-   **02 · Year 1 — Semester 2 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **03 · Year 2 — Semester 3 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **04 · Year 2 — Semester 4 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **05 · Year 3 — Semester 5 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **06 · Year 3 — Semester 6 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **07 · Year 4 — Semester 7 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+-   **08 · Year 4 — Semester 8 · Coming soon**
+
+    Notes, board questions and PDFs will be added here.
+
+</div>
+
 ## Your academic toolkit
 
 Six everyday tools, one tap each.
@@ -57,48 +108,6 @@ Six everyday tools, one tap each.
     Saved pages and your own reading progress in one place.
 
     [Open dashboard](tools/study-dashboard.md)
-
-</div>
-
-## Pick your semester
-
-One semester at a time. Semester 1 is live now; the rest open here as their notes and PDFs are added — same layout every time, so nothing gets lost.
-
-<div class="grid cards semester-cards" markdown>
-
--   **01 · Year 1 — Semester 1 · Available now**
-
-    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
-
-    [Explore Semester 1](subjects/semester-1/index.md)
-
--   **02 · Year 1 — Semester 2 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **03 · Year 2 — Semester 3 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **04 · Year 2 — Semester 4 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **05 · Year 3 — Semester 5 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **06 · Year 3 — Semester 6 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **07 · Year 4 — Semester 7 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
-
--   **08 · Year 4 — Semester 8 · Coming soon**
-
-    Notes, board questions and PDFs will be added here.
 
 </div>
 
