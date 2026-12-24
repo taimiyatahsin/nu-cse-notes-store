@@ -950,3 +950,32 @@
 }
 .md-typeset .semester-cards > ul > li:not(:first-child) { opacity: .72; }
 .md-typeset .semester-cards > ul > li > p:first-child { font-size: 1.02em; }
+
+/* Fresh background */
+[data-md-color-scheme="default"] body {
+  background:
+    radial-gradient(900px 480px at 85% -5%, rgba(37,166,184,.16), transparent 60%),
+    radial-gradient(800px 460px at -10% 12%, rgba(49,95,189,.13), transparent 60%),
+    radial-gradient(700px 500px at 55% 110%, rgba(198,93,143,.09), transparent 60%),
+    linear-gradient(180deg, #eef4fb 0%, #f6f9fd 45%, #fdf7f9 100%);
+  background-attachment: fixed;
+}
+[data-md-color-scheme="slate"] body {
+  background:
+    radial-gradient(900px 480px at 85% -5%, rgba(37,166,184,.20), transparent 60%),
+    radial-gradient(800px 460px at -10% 12%, rgba(49,95,189,.22), transparent 60%),
+    radial-gradient(700px 500px at 55% 110%, rgba(124,92,191,.16), transparent 60%),
+    linear-gradient(180deg, #0d1626 0%, #101a2b 50%, #131426 100%);
+  background-attachment: fixed;
+}
+.md-main { background: transparent; }
+.md-typeset .grid.cards > ul > li {
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(6px);
+}
+.md-typeset .portal-hero {
+  background:
+    radial-gradient(circle at 88% 8%, rgba(94,209,224,.45), transparent 34%),
+    radial-gradient(circle at 6% 105%, rgba(198,93,143,.32), transparent 42%),
+    linear-gradient(125deg, #12233f 0%, #1c3d68 55%, #1f6a7d 100%);
+}
