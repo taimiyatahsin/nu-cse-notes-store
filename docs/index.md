@@ -18,7 +18,7 @@ Find course notes, worked examples, programming exercises and reference tools in
 
 Board-question, shortcut and solved PDFs for the January exams. Tap a PDF to open it; no need to search through folders.
 
-<div class="grid cards" markdown>
+<div class="grid cards exam-pdf-cards" markdown>
 
 -   **SPL (510201)**
 

@@ -904,3 +904,41 @@
     transition: none !important;
   }
 }
+
+/* Exam PDF quick-access cards */
+.md-typeset h2#exam-pdfs-one-tap {
+  display: flex; align-items: center; gap: .55rem;
+}
+.md-typeset h2#exam-pdfs-one-tap::before {
+  content: ""; width: .32rem; height: 1.35em; border-radius: 99px;
+  background: linear-gradient(180deg, #25a6b8, #315fbd);
+}
+.md-typeset .exam-pdf-cards > ul > li {
+  position: relative; overflow: hidden; padding-top: 1.05rem;
+}
+.md-typeset .exam-pdf-cards > ul > li::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
+  background: linear-gradient(90deg, #315fbd, #25a6b8);
+}
+.md-typeset .exam-pdf-cards > ul > li:nth-child(2)::before {
+  background: linear-gradient(90deg, #7c5cbf, #c65d8f);
+}
+.md-typeset .exam-pdf-cards > ul > li:nth-child(3)::before {
+  background: linear-gradient(90deg, #e08a3c, #d95f5f);
+}
+.md-typeset .exam-pdf-cards > ul > li > p { margin: .35rem 0; }
+.md-typeset .exam-pdf-cards > ul > li > p > a {
+  display: block; padding: .55rem .75rem; border: 1px solid var(--line);
+  border-radius: 10px; background: var(--md-default-bg-color);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.md-typeset .exam-pdf-cards > ul > li > p > a:hover {
+  border-color: var(--md-accent-fg-color); transform: translateX(2px);
+}
+.md-typeset .exam-pdf-cards > ul > li > p:last-child > a {
+  border-style: dashed; text-align: center; font-size: .92em;
+}
+@media (max-width: 600px) {
+  .md-typeset .exam-pdf-cards > ul > li > p > a { padding: .7rem .8rem; }
+  .md-typeset .portal-hero .md-button { display: block; text-align: center; margin-right: 0; }
+}
