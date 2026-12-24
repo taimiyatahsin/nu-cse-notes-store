@@ -104,6 +104,10 @@ One semester at a time. Semester 1 is live now; the rest open here as their note
 
 ## First semester
 
+<details class="semester-toggle" markdown>
+<summary><strong>First semester subjects — tap to open</strong></summary>
+
+
 The subject directory includes all seven subjects. Choose a course to see its available notes and learning materials.
 
 <div class="grid cards" markdown>
@@ -153,6 +157,8 @@ The subject directory includes all seven subjects. Choose a course to see its av
 </div>
 
 [View the complete First Semester directory](subjects/semester-1/index.md)
+
+</details>
 
 ## Official university links
 
