@@ -5,8 +5,6 @@ hide:
 ---
 
 <div class="portal-hero" markdown>
-<p class="eyebrow">YOUR NU CSE COMPANION · ALL 8 SEMESTERS</p>
-
 ## Every semester. Every PDF. One place.
 
 Notes, board questions and PDFs for NU CSE students.
@@ -15,15 +13,6 @@ Notes, board questions and PDFs for NU CSE students.
 [All PDFs Library](tools/pdf-library.md){ .md-button }
 [Academic toolkit](#your-academic-toolkit){ .md-button }
 
-<div class="hero-stage" aria-hidden="true">
-<span class="stage-card sc1">Semester 1</span>
-<span class="stage-card sc2">SPL · 510201</span>
-<span class="stage-card sc3">EEC · 510203</span>
-<span class="stage-card sc4">Physics · 510207</span>
-<span class="stage-card sc5">Board Questions</span>
-<span class="stage-card sc6">Shortcut Basics</span>
-<span class="stage-ring"></span>
-</div>
 </div>
 
 ## Cinematic overview
@@ -57,7 +46,6 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 [Exam Suggestion](tools/exam-suggestion.md){ .md-button }
 [CGPA Calculator](tools/cgpa-calculator.md){ .md-button }
 [Formula Sheets](tools/formula-sheets.md){ .md-button }
-[All PDFs](tools/pdf-library.md){ .md-button }
 
 ## Pick your semester
 
@@ -149,49 +137,40 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 <summary><strong>First semester subjects — tap to open</strong></summary>
 
 
-The subject directory includes all seven subjects. Choose a course to see its available notes and learning materials.
-
 <div class="grid cards" markdown>
 
 - **Structured Programming Language (510201)**
 
-  C programming concepts, algorithms and worked examples.
 
   [Open SPL](subjects/spl/index.md)
 
 - **SPL Laboratory (510202)**
 
-  Programming exercises and laboratory materials.
 
   [Open SPL Lab](subjects/spl-lab/index.md)
 
 - **Electrical and Electronic Circuits (510203)**
 
-  Circuit theory and electronic fundamentals.
 
   [Open EEC](subjects/eec/index.md)
 
 - **EEC Laboratory (510204)**
 
-  Practical circuit experiments and lab materials.
 
   [Open EEC Lab](subjects/eec-lab/index.md)
 
 - **Calculus (510205)**
 
-  Limits, differentiation, integration and applications.
 
   [Open Calculus](subjects/cal/index.md)
 
 - **Physics (510207)**
 
-  Core physics topics and study references.
 
   [Open Physics](subjects/phy/index.md)
 
 - **English (510209)**
 
-  Grammar, reading, writing and communication.
 
   [Open English](subjects/eng/index.md)
 
@@ -203,8 +182,6 @@ The subject directory includes all seven subjects. Choose a course to see its av
 
 ## Official university links
 
-Use National University sources for current notices, examination schedules and academic instructions.
-
 - [NU official website](https://www.nu.ac.bd/)
 - [Admission and registration notices](https://www.nu.ac.bd/Admission-and-Registration-Cell-Notices.php)
 - [Examination Controller notices](https://www.nu.ac.bd/Exam-Controller-Office-Notices.php)
@@ -213,16 +190,10 @@ Use National University sources for current notices, examination schedules and a
 - [NU results](http://result.nu.ac.bd)
 - [Professional syllabus archive](https://www.nu.ac.bd/syllabus-professionals.php)
 
-Check the latest notice and confirm examination requirements with your department. Links and services may change.
-
 ## About the materials
 
-This is an independent study resource and is not an official National University website. The syllabus overview references the NU CSE syllabus effective from the 2017–2018 session; it may not apply unchanged to every admission session. Confirm your applicable syllabus and examination scope with your department.
-
-Newly written exercises are practice materials, not verified previous-year questions. Question-paper links and student-uploaded copies are secondary sources and should be checked before use. Detailed notes are currently concentrated on the first semester; listing a course does not mean that a complete set of notes is available for it.
+Independent study resource, not an official National University website. Confirm your syllabus and exam scope with your department.
 
 ## Feedback and resource requests
-
-Report an error, suggest a site improvement or request a study resource by email.
 
 [Email taimiyatahsin1@gmail.com](mailto:taimiyatahsin1@gmail.com?subject=NU%20CSE%20Notes%20Store%20Feedback){ .md-button }
