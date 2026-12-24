@@ -118,6 +118,34 @@ Read online: [Board Questions & Exam Suggestion](../subjects/phy/board-question-
 - **Verb** · [View PDF](../pdfs/semester-1/eng/verb.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eng/verb.pdf){ download="verb.pdf" }
 - **WH Question** · [View PDF](../pdfs/semester-1/eng/WH_question.pdf){ target=_blank } · [Download PDF](../pdfs/semester-1/eng/WH_question.pdf){ download="WH_question.pdf" }
 
+## Semester 2
+
+Coming soon.
+
+## Semester 3
+
+Coming soon.
+
+## Semester 4
+
+Coming soon.
+
+## Semester 5
+
+Coming soon.
+
+## Semester 6
+
+Coming soon.
+
+## Semester 7
+
+Coming soon.
+
+## Semester 8
+
+Coming soon.
+
 **PDF actions:** The **View PDF** link opens the browser's built-in PDF viewer in a new tab. The **Download PDF** link requests a local download. Browser settings may affect whether a PDF opens or downloads automatically.
 
 ---

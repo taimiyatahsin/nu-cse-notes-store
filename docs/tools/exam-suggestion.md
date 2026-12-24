@@ -26,7 +26,7 @@ All nine PDFs are also listed with view/download links in the [All PDFs Library]
 !!! warning "Read this before you rely on a suggestion"
     These checklists are compiled from student-collected previous-year question lists, not from an official National University archive. Priority (★★★ / ★★ / ★) reflects repetition and recency in those lists only. No question is guaranteed to appear, and marks are not invented where the source lists do not show them. Confirm your syllabus, course scope and examination instructions with your department.
 
-## Subjects
+## Semester 1
 
 <div class="grid cards" markdown>
 
@@ -51,3 +51,31 @@ All nine PDFs are also listed with view/download links in the [All PDFs Library]
 </div>
 
 For original paper copies and external question banks, see the [Previous Year Questions (PYQ) Library](pyq-library.md).
+
+## Semester 2
+
+Coming soon.
+
+## Semester 3
+
+Coming soon.
+
+## Semester 4
+
+Coming soon.
+
+## Semester 5
+
+Coming soon.
+
+## Semester 6
+
+Coming soon.
+
+## Semester 7
+
+Coming soon.
+
+## Semester 8
+
+Coming soon.
