@@ -26,6 +26,28 @@ Notes, board questions, exam suggestions, PDFs and study tools for NU CSE studen
 </div>
 </div>
 
+## Cinematic overview
+
+<div class="cine" id="cine-overview">
+  <div class="cine-stage">
+    <section class="cine-act is-active"><p class="cine-eyebrow">ACADEMIC HUB</p><h3>Your academic toolkit</h3><p>CGPA Calculator · Programming Hub · Exam Suggestion · Formula Sheets · Notes Library · Study Dashboard</p></section>
+    <section class="cine-act"><p class="cine-eyebrow">COMPLETE ROADMAP</p><h3>Eight semesters, clearly mapped</h3><p>Semester 1 is available now. Semesters 2–8 open in sequence.</p></section>
+    <section class="cine-act"><p class="cine-eyebrow">SEMESTER 1 · AVAILABLE NOW</p><h3>Three core subjects. Every PDF ready.</h3><p>SPL 510201 · EEC 510203 · Physics 510207 — Board Questions, Shortcut Basics and Topic-wise Solved for each.</p></section>
+    <section class="cine-act"><p class="cine-eyebrow">CLEAN &amp; ORGANISED</p><h3>Notes you can actually read</h3><p>Crisp, printable PDFs sorted by subject code, with key equations and solved board questions.</p></section>
+    <section class="cine-act"><p class="cine-eyebrow">NU CSE NOTES STORE</p><h3>Every semester. Every PDF. One place.</h3><p><a class="md-button md-button--primary" href="subjects/semester-1/">Explore Semester 1</a></p></section>
+  </div>
+  <div class="cine-bar"><button type="button" class="cine-btn" id="cine-toggle">Pause</button><div class="cine-track"><div class="cine-fill" id="cine-fill"></div></div><span class="cine-time" id="cine-time">00:00 / 00:30</span><button type="button" class="cine-btn" id="cine-replay">Replay</button></div>
+</div>
+<script>
+(function(){var acts=document.querySelectorAll('#cine-overview .cine-act');if(!acts.length)return;var i=0,t=0,playing=true,D=6,T=D*acts.length;
+var fill=document.getElementById('cine-fill'),time=document.getElementById('cine-time'),btn=document.getElementById('cine-toggle');
+function fmt(s){return '00:'+String(Math.floor(s)).padStart(2,'0')}
+function show(n){acts.forEach(function(a,k){a.classList.toggle('is-active',k===n)})}
+setInterval(function(){if(!playing)return;t+=0.1;if(t>=T){t=0}var n=Math.floor(t/D);if(n!==i){i=n;show(i)}fill.style.width=(t/T*100)+'%';time.textContent=fmt(t)+' / '+fmt(T)},100);
+btn.onclick=function(){playing=!playing;btn.textContent=playing?'Pause':'Play'};
+document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playing=true;btn.textContent='Pause'};})();
+</script>
+
 ## Find it fast
 
 [Semester 1](subjects/semester-1/index.md){ .md-button .md-button--primary }
