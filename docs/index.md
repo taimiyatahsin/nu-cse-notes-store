@@ -64,7 +64,7 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 
 <div class="grid cards semester-cards" markdown>
 
--   **01 · Year 1 — Semester 1 · Available now**
+-   **01 · Year 1 — Semester 1**
 
     SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
 
