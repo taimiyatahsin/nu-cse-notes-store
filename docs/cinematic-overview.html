@@ -1245,7 +1245,7 @@
         <!-- Filter Pills -->
         <div class="filter-bar" id="filterBar" role="group" aria-label="Filter semesters">
           <button type="button" class="filter-pill active" data-filter="all">All Semesters (8)</button>
-          <button type="button" class="filter-pill" data-filter="available" id="filterAvailBtn">Available Now (1)</button>
+          <button type="button" class="filter-pill" data-filter="available" id="filterAvailBtn">Semester 1</button>
           <button type="button" class="filter-pill" data-filter="coming-soon" id="filterSoonBtn">Coming Soon (7)</button>
         </div>
 
@@ -1603,7 +1603,7 @@
         document.getElementById('heroTitle').textContent = SITE_DATA.brand.title;
         document.getElementById('heroTagline').textContent = SITE_DATA.brand.tagline;
         document.getElementById('navLiveBadge').textContent = `${liveCount} / ${total} Semesters Live`;
-        document.getElementById('filterAvailBtn').textContent = `Available Now (${liveCount})`;
+        document.getElementById('filterAvailBtn').textContent = 'Semester 1';
         document.getElementById('filterSoonBtn').textContent = `Coming Soon (${soonCount})`;
 
         document.getElementById('statStrip').innerHTML = `
@@ -1672,7 +1672,7 @@
                 <div class="sem-title">${sem.title}</div>
               </div>
               <div class="sem-footer">
-                <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Available now' : 'Coming soon'}</span>
+                <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Semester 1' : 'Coming soon'}</span>
                 <span class="sem-count">${sem.subjects.length} Subjects</span>
               </div>
             </button>
@@ -1726,7 +1726,7 @@
               <h3>${sem.title} — ${sem.year}</h3>
               <p>${isAvail ? 'All 3-tier PDF notes are ready to preview or download.' : 'Planned NU CSE curriculum preview — notes & PDFs in preparation.'}</p>
             </div>
-            <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Available now' : 'Coming soon'}</span>
+            <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Semester 1' : 'Coming soon'}</span>
           </div>
           <div class="spotlight-subjects">${subjectsHtml}</div>
         `;
