@@ -11,9 +11,9 @@ hide:
 
 Notes, board questions, exam suggestions, PDFs and study tools for NU CSE students — organised semester by semester, so you always know where to start.
 
-[First Semester Subjects](subjects/semester-1/index.md){ .md-button .md-button--primary }
+[Pick your semester](#pick-your-semester){ .md-button .md-button--primary }
 [All PDFs Library](tools/pdf-library.md){ .md-button }
-[Exam Suggestion](tools/exam-suggestion.md){ .md-button }
+[Academic toolkit](#your-academic-toolkit){ .md-button }
 </div>
 
 ## Your academic toolkit
