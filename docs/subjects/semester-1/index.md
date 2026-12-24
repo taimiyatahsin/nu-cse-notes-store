@@ -1,10 +1,22 @@
 # First Semester — Subject Overview
 
-Welcome to the NU CSE First Semester study area. This page is the central directory for **all seven first-semester subjects**. Choose a subject below to open its notes, syllabus topics, revision materials and available resources.
+All seven first-semester subjects in one place.
+
+
+## Exam Suggestion — Semester 1
+
+All subjects together:
+
+- [SPL 510201 — Board Questions & Suggestion](../spl/board-question-suggestion.md)
+- [SPL Lab 510202](../spl-lab/index.md)
+- [EEC 510203 — Board Questions & Suggestion](../eec/board-question-suggestion.md)
+- [EEC Lab 510204](../eec-lab/index.md)
+- [Calculus 510205 — Exam Revision Guide](../cal/exam-revision-guide.md)
+- [Physics 510207 — Board Questions & Suggestion](../phy/board-question-suggestion.md)
+- [English 510209 — Exam Preparation](../eng/midterm-exam-preparation.md)
 
 ## Exam PDFs — Semester 1
 
-Semester 1 exam PDFs, subject by subject. Each subject has the same three PDFs in the same order.
 
 <div class="grid cards exam-pdf-cards" markdown>
 

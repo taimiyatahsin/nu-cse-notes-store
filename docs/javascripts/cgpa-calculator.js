@@ -37,7 +37,7 @@
     };
 
     // Give every grade control a course-specific accessible name for screen readers.
-    $(".cgpa-course-row").forEach(row=>{
+    $$(".cgpa-course-row").forEach(row=>{
       const name=fieldValue($(".cgpa-course-name",row))||"this course";
       const original=$(".cgpa-grade",row),retake=$(".cgpa-retake-grade",row);
       if(original)original.setAttribute("aria-label","Original grade for "+name);
