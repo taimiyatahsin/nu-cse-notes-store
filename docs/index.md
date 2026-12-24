@@ -47,47 +47,6 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 [CGPA Calculator](tools/cgpa-calculator.md){ .md-button }
 [Formula Sheets](tools/formula-sheets.md){ .md-button }
 
-## Pick your semester
-
-
-<div class="grid cards semester-cards" markdown>
-
--   **01 · Year 1 — Semester 1**
-
-    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
-
-    [Explore Semester 1](subjects/semester-1/index.md)
-
--   **02 · Year 1 — Semester 2 · Coming soon**
-
-    [Open Semester 2](subjects/semester-2/index.md)
-
--   **03 · Year 2 — Semester 3 · Coming soon**
-
-    [Open Semester 3](subjects/semester-3/index.md)
-
--   **04 · Year 2 — Semester 4 · Coming soon**
-
-    [Open Semester 4](subjects/semester-4/index.md)
-
--   **05 · Year 3 — Semester 5 · Coming soon**
-
-    [Open Semester 5](subjects/semester-5/index.md)
-
--   **06 · Year 3 — Semester 6 · Coming soon**
-
-    [Open Semester 6](subjects/semester-6/index.md)
-
--   **07 · Year 4 — Semester 7 · Coming soon**
-
-    [Open Semester 7](subjects/semester-7/index.md)
-
--   **08 · Year 4 — Semester 8 · Coming soon**
-
-    [Open Semester 8](subjects/semester-8/index.md)
-
-</div>
-
 ## Your academic toolkit
 
 
@@ -128,6 +87,47 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
     Saved pages and your own reading progress in one place.
 
     [Open dashboard](tools/study-dashboard.md)
+
+</div>
+
+## Pick your semester
+
+
+<div class="grid cards semester-cards" markdown>
+
+-   **01 · Year 1 — Semester 1**
+
+    SPL, SPL Lab, EEC, EEC Lab, Calculus, Physics and English, with exam suggestion PDFs.
+
+    [Explore Semester 1](subjects/semester-1/index.md)
+
+-   **02 · Year 1 — Semester 2 · Coming soon**
+
+    [Open Semester 2](subjects/semester-2/index.md)
+
+-   **03 · Year 2 — Semester 3 · Coming soon**
+
+    [Open Semester 3](subjects/semester-3/index.md)
+
+-   **04 · Year 2 — Semester 4 · Coming soon**
+
+    [Open Semester 4](subjects/semester-4/index.md)
+
+-   **05 · Year 3 — Semester 5 · Coming soon**
+
+    [Open Semester 5](subjects/semester-5/index.md)
+
+-   **06 · Year 3 — Semester 6 · Coming soon**
+
+    [Open Semester 6](subjects/semester-6/index.md)
+
+-   **07 · Year 4 — Semester 7 · Coming soon**
+
+    [Open Semester 7](subjects/semester-7/index.md)
+
+-   **08 · Year 4 — Semester 8 · Coming soon**
+
+    [Open Semester 8](subjects/semester-8/index.md)
 
 </div>
 
