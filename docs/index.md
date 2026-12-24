@@ -23,11 +23,10 @@ Notes, board questions and PDFs for NU CSE students.
   <div class="cine-stage">
     <section class="cine-act is-active"><p class="cine-eyebrow">ACADEMIC HUB</p><h3>Your academic toolkit</h3><p>CGPA Calculator · Programming Hub · Exam Suggestion · Formula Sheets · Notes Library · Study Dashboard</p></section>
     <section class="cine-act"><p class="cine-eyebrow">COMPLETE ROADMAP</p><h3>Eight semesters, clearly mapped</h3><p>All eight semesters, clearly mapped.</p></section>
-    <section class="cine-act"><p class="cine-eyebrow">SEMESTER 1</p><h3>Semester 1 subjects and PDFs</h3><p>SPL 510201 · EEC 510203 · Physics 510207 — Board Questions, Shortcut Basics and Topic-wise Solved for each.</p></section>
     <section class="cine-act"><p class="cine-eyebrow">CLEAN &amp; ORGANISED</p><h3>Notes you can actually read</h3><p>Crisp, printable PDFs sorted by subject code, with key equations and solved board questions.</p></section>
     <section class="cine-act"><p class="cine-eyebrow">NU CSE NOTES STORE</p><h3>Every semester. Every PDF. One place.</h3><p><a class="md-button md-button--primary" href="subjects/semester-1/">Explore Semester 1</a></p></section>
   </div>
-  <div class="cine-bar"><button type="button" class="cine-btn" id="cine-toggle">Pause</button><div class="cine-track"><div class="cine-fill" id="cine-fill"></div></div><span class="cine-time" id="cine-time">00:00 / 00:30</span><button type="button" class="cine-btn" id="cine-replay">Replay</button></div>
+  <div class="cine-bar"><button type="button" class="cine-btn" id="cine-toggle">Pause</button><div class="cine-track"><div class="cine-fill" id="cine-fill"></div></div><span class="cine-time" id="cine-time">00:00 / 00:24</span><button type="button" class="cine-btn" id="cine-replay">Replay</button></div>
 </div>
 <script>
 (function(){var acts=document.querySelectorAll('#cine-overview .cine-act');if(!acts.length)return;var i=0,t=0,playing=true,D=6,T=D*acts.length;
