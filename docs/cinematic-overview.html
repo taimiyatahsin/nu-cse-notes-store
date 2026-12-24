@@ -1,0 +1,2033 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="studio">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NU CSE Notes Store — Full 8-Semester Cinematic Overview</title>
+
+  <style>
+    /* =========================================================================
+       1. CINEMATIC MOOD PRESETS (CSS Variables)
+       Switch moods via data-theme="studio" | "golden" | "cinema"
+       ========================================================================= */
+    :root,
+    [data-theme="studio"] {
+      --bg-base: #f7f9fc;
+      --bg-gradient: radial-gradient(circle at 50% 18%, #ffffff 0%, #f7f9fc 55%, #edf2f7 100%);
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --surface-solid: #ffffff;
+      --surface-nav: rgba(255, 255, 255, 0.76);
+      --surface-pill: rgba(255, 255, 255, 0.88);
+      --surface-subtle: rgba(15, 23, 42, 0.035);
+      --border-glass: rgba(15, 23, 42, 0.08);
+      --border-strong: rgba(23, 87, 194, 0.28);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent-blue: #1757c2;
+      --accent-blue-hover: #1348a3;
+      --accent-soft: rgba(23, 87, 194, 0.08);
+      --accent-glow: rgba(23, 87, 194, 0.20);
+      --vignette-color: rgba(15, 23, 42, 0.055);
+      --shadow-card: 0 18px 42px -14px rgba(15, 23, 42, 0.08), 0 4px 12px -4px rgba(15, 23, 42, 0.04);
+      --grain-opacity: 0.025;
+    }
+
+    [data-theme="golden"] {
+      --bg-base: #fdf8f0;
+      --bg-gradient: radial-gradient(circle at 18% 12%, #fff8eb 0%, #fdf8f0 50%, #f3eadc 100%);
+      --surface-glass: rgba(255, 252, 247, 0.80);
+      --surface-solid: #fffcf7;
+      --surface-nav: rgba(255, 251, 244, 0.78);
+      --surface-pill: rgba(255, 252, 247, 0.90);
+      --surface-subtle: rgba(120, 72, 24, 0.045);
+      --border-glass: rgba(120, 72, 24, 0.11);
+      --border-strong: rgba(23, 87, 194, 0.30);
+      --text-primary: #1c1917;
+      --text-secondary: #57534e;
+      --text-muted: #78716c;
+      --accent-blue: #1757c2;
+      --accent-blue-hover: #1348a3;
+      --accent-soft: rgba(23, 87, 194, 0.09);
+      --accent-glow: rgba(23, 87, 194, 0.22);
+      --vignette-color: rgba(120, 53, 15, 0.09);
+      --shadow-card: 0 20px 44px -14px rgba(120, 53, 15, 0.10), 0 4px 12px -4px rgba(28, 25, 23, 0.05);
+      --grain-opacity: 0.034;
+    }
+
+    [data-theme="cinema"] {
+      --bg-base: #090d14;
+      --bg-gradient: radial-gradient(circle at 50% 18%, #131b2b 0%, #090d14 62%, #05070b 100%);
+      --surface-glass: rgba(17, 24, 39, 0.68);
+      --surface-solid: #111827;
+      --surface-nav: rgba(9, 13, 20, 0.78);
+      --surface-pill: rgba(15, 23, 42, 0.88);
+      --surface-subtle: rgba(255, 255, 255, 0.05);
+      --border-glass: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(59, 130, 246, 0.42);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-blue: #2563eb;
+      --accent-blue-hover: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-glow: rgba(37, 99, 235, 0.35);
+      --vignette-color: rgba(0, 0, 0, 0.58);
+      --shadow-card: 0 22px 50px -12px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+      --grain-opacity: 0.042;
+    }
+
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-base);
+      background-image: var(--bg-gradient);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      transition: background-color 0.45s ease, color 0.35s ease;
+    }
+
+    /* =========================================================================
+       2. 3-LAYER CINEMATIC BACKGROUND + VIGNETTE + 35MM FILM GRAIN
+       ========================================================================= */
+    #cinematic-bg {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      display: block;
+    }
+
+    .cinema-vignette {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: radial-gradient(ellipse 78% 78% at 50% 50%, transparent 56%, var(--vignette-color) 100%);
+    }
+
+    .cinema-grain {
+      position: fixed;
+      inset: -50%;
+      width: 200%;
+      height: 200%;
+      z-index: 2;
+      pointer-events: none;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 180px 180px;
+      transition: opacity 0.3s ease;
+    }
+
+    body.no-grain .cinema-grain {
+      opacity: 0;
+    }
+
+    /* =========================================================================
+       3. SCROLL-REVEAL ANIMATIONS (Apple-style Focus Pull)
+       ========================================================================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      filter: blur(6px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    /* =========================================================================
+       4. LAYOUT & STICKY GLASS NAVBAR
+       ========================================================================= */
+    .page-layer {
+      position: relative;
+      z-index: 10;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--surface-nav);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-glass);
+    }
+
+    .nav-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-blue);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .live-counter-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-blue);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-strong);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .btn-nav-tour {
+      appearance: none;
+      border: none;
+      background: var(--accent-blue);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-nav-tour:hover {
+      background: var(--accent-blue-hover);
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section.section-block {
+      padding: 84px 0;
+      scroll-margin-top: 72px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px;
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-blue);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3.8vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* =========================================================================
+       5. SECTION 1: CINEMATIC HERO & DYNAMIC STAT STRIP
+       ========================================================================= */
+    .hero-section {
+      padding: 78px 0 64px;
+      text-align: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-blue);
+      background: var(--surface-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-strong);
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 5.8vw, 64px);
+      font-weight: 700;
+      letter-spacing: -0.038em;
+      line-height: 1.06;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .hero-tagline {
+      font-size: clamp(18px, 2.3vw, 24px);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      color: var(--text-secondary);
+      max-width: 640px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 52px;
+    }
+
+    .btn-primary {
+      appearance: none;
+      border: none;
+      background: var(--accent-blue);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      padding: 13px 28px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 12px 28px -8px var(--accent-glow);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-blue-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      appearance: none;
+      background: var(--surface-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--text-primary);
+      border: 1px solid var(--border-glass);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 13px 26px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    /* Dynamic Stat Strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .stat-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-card);
+      text-align: left;
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent-blue);
+      transition: width 0.6s ease;
+    }
+
+    /* =========================================================================
+       6. SECTION 2: YOUR ACADEMIC TOOLKIT (3x2 Glass Grid)
+       ========================================================================= */
+    .toolkit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      perspective: 1000px;
+    }
+
+    .toolkit-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.2s ease-out, border-color 0.2s ease;
+    }
+
+    .toolkit-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .toolkit-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .toolkit-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .toolkit-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    .toolkit-title {
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .toolkit-desc {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* =========================================================================
+       7. SECTION 3: THE COMPLETE 8-SEMESTER ROADMAP + SPOTLIGHT PANEL
+       ========================================================================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border-glass);
+      background: var(--surface-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .filter-pill.active {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: #ffffff;
+      box-shadow: 0 6px 18px -4px var(--accent-glow);
+    }
+
+    .semester-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .semester-card {
+      appearance: none;
+      text-align: left;
+      width: 100%;
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      box-shadow: var(--shadow-card);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 142px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .semester-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+
+    .semester-card.available {
+      border: 1.5px solid var(--accent-blue);
+      box-shadow: 0 14px 34px -10px var(--accent-glow), 0 0 0 3px var(--accent-soft);
+    }
+
+    .semester-card.selected {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 2px;
+    }
+
+    .sem-year {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .semester-card.available .sem-year {
+      color: var(--accent-blue);
+    }
+
+    .sem-title {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 4px 0 14px;
+    }
+
+    .sem-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sem-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .sem-badge.live {
+      background: var(--accent-blue);
+      color: #ffffff;
+    }
+
+    .sem-badge.soon {
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+    }
+
+    .sem-count {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Semester Spotlight Panel */
+    .spotlight-panel {
+      background: var(--surface-glass);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .spotlight-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border-glass);
+    }
+
+    .spotlight-title-wrap h3 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .spotlight-title-wrap p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .spotlight-subjects {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .subject-card {
+      background: var(--surface-solid);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .subject-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .subject-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .subject-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-blue);
+      background: var(--accent-soft);
+      padding: 3px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .pdf-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pdf-row-btn {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-glass);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .pdf-row-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--accent-blue);
+      background: var(--accent-soft);
+    }
+
+    .pdf-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      background: var(--surface-solid);
+      border: 1px solid var(--border-strong);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .upcoming-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      border: 1px dashed var(--border-glass);
+      border-radius: 10px;
+      padding: 12px;
+      line-height: 1.45;
+    }
+
+    /* =========================================================================
+       8. SECTION 4: ONE CONSISTENT SYSTEM + GOLDEN-HOUR LAPTOP MOCKUP
+       ========================================================================= */
+    .system-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .tier-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tier-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .tier-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      background: var(--accent-soft);
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tier-card h4 {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .tier-card p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Golden-Hour Desk & Laptop Mockup (Pure CSS/HTML) */
+    .desk-mockup {
+      position: relative;
+      height: 360px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: linear-gradient(125deg, rgba(255, 243, 224, 0.85) 0%, rgba(255, 251, 245, 0.94) 50%, #f1f5f9 100%);
+      border: 1px solid var(--border-glass);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .desk-sun {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse 60% 65% at 15% 12%, rgba(251, 191, 36, 0.28) 0%, transparent 70%);
+    }
+
+    .desk-table {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 34%;
+      background: linear-gradient(180deg, #f3efe9 0%, #e7e0d5 100%);
+      border-top: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .laptop {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform: translateY(-6px);
+    }
+
+    .laptop-lid {
+      width: 360px;
+      max-width: 78%;
+      height: 222px;
+      background: #0f172a;
+      border-radius: 14px 14px 4px 4px;
+      padding: 9px 9px 11px;
+      border: 2px solid #cbd5e1;
+      box-shadow: 0 22px 42px -12px rgba(15, 23, 42, 0.28);
+    }
+
+    .laptop-screen {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: #0f172a;
+    }
+
+    .mock-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9px;
+      font-weight: 700;
+      border-bottom: 1px solid #f1f5f9;
+      padding-bottom: 6px;
+    }
+
+    .mock-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+    }
+
+    .mock-sem {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 5px;
+      padding: 6px 4px;
+      text-align: center;
+      font-size: 7.5px;
+      font-weight: 600;
+      color: #64748b;
+    }
+
+    .mock-sem.live {
+      background: rgba(23, 87, 194, 0.08);
+      border-color: #1757c2;
+      color: #1757c2;
+    }
+
+    .mock-footer-bar {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.5px;
+      color: #64748b;
+      background: #f8fafc;
+      padding: 6px 8px;
+      border-radius: 5px;
+    }
+
+    .laptop-base {
+      width: 416px;
+      max-width: 88%;
+      height: 12px;
+      background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 70%, #94a3b8 100%);
+      border-radius: 2px 2px 12px 12px;
+    }
+
+    /* =========================================================================
+       9. FOOTER
+       ========================================================================= */
+    .site-footer {
+      border-top: 1px solid var(--border-glass);
+      padding: 48px 24px 110px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .footer-tag {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    /* =========================================================================
+       10. PDF PREVIEW MODAL
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background: rgba(15, 23, 42, 0.48);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 540px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-code-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      white-space: pre-wrap;
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* =========================================================================
+       11. COMPACT FLOATING CINEMATIC CONTROL PILL (Bottom-Right)
+       ========================================================================= */
+    .control-pill {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 50;
+      background: var(--surface-pill);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      box-shadow: var(--shadow-card);
+      padding: 12px 14px;
+      width: 320px;
+      max-width: calc(100vw - 24px);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .ctrl-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .ctrl-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .tour-status {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--accent-blue);
+      font-weight: 600;
+    }
+
+    .preset-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      background: var(--surface-subtle);
+      padding: 3px;
+      border-radius: 10px;
+    }
+
+    .preset-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .preset-btn.active {
+      background: var(--accent-blue);
+      color: #ffffff;
+    }
+
+    .chip-btn {
+      appearance: none;
+      flex: 1;
+      border: 1px solid var(--border-glass);
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .chip-btn.on {
+      background: var(--accent-soft);
+      border-color: var(--border-strong);
+      color: var(--accent-blue);
+    }
+
+    /* =========================================================================
+       12. RESPONSIVE BREAKPOINTS & REDUCED MOTION
+       ========================================================================= */
+    @media (max-width: 960px) {
+      .stat-strip,
+      .semester-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .toolkit-grid,
+      .spotlight-subjects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .system-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .toolkit-grid,
+      .spotlight-subjects {
+        grid-template-columns: 1fr;
+      }
+      .live-counter-badge {
+        display: none;
+      }
+      .control-pill {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        width: auto;
+      }
+      section.section-block {
+        padding: 56px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 3-Layer Cinematic Background -->
+  <canvas id="cinematic-bg" aria-hidden="true"></canvas>
+  <div class="cinema-vignette" aria-hidden="true"></div>
+  <div class="cinema-grain" aria-hidden="true"></div>
+
+  <!-- Main Foreground Layer -->
+  <div class="page-layer">
+    <!-- Minimal Sticky Glass Navbar -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="brand">
+          <span class="brand-dot"></span>
+          <span id="navBrandTitle">NU CSE Notes Store</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#toolkit">Toolkit</a>
+          <a href="#roadmap">All 8 Semesters</a>
+          <a href="#pdf-system">PDF System</a>
+        </nav>
+        <div class="nav-right">
+          <span id="navLiveBadge" class="live-counter-badge">1 / 8 Semesters Live</span>
+          <button type="button" id="navTourBtn" class="btn-nav-tour">Start Tour</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- SECTION 1: CINEMATIC HERO -->
+      <section id="hero" class="hero-section reveal">
+        <div class="hero-pill">4-Year B.Sc. CSE Academic Hub · All 8 Semesters</div>
+        <h1 class="hero-title" id="heroTitle">NU CSE Notes Store</h1>
+        <p class="hero-tagline" id="heroTagline">Every semester. Every PDF. One place.</p>
+        <div class="hero-actions">
+          <a href="#roadmap" class="btn-primary">Explore All 8 Semesters</a>
+          <button type="button" id="heroTourBtn" class="btn-secondary">Play Cinematic Tour</button>
+        </div>
+
+        <!-- Auto-Calculated Dynamic Stat Strip -->
+        <div class="stat-strip" id="statStrip"></div>
+      </section>
+
+      <!-- SECTION 2: YOUR ACADEMIC TOOLKIT -->
+      <section id="toolkit" class="section-block reveal">
+        <div class="section-header">
+          <div class="section-eyebrow">Academic Hub</div>
+          <h2 class="section-title">Your Academic Toolkit</h2>
+          <p class="section-desc">Six essential utilities designed specifically for National University CSE students across all four years.</p>
+        </div>
+        <div class="toolkit-grid" id="toolkitGrid"></div>
+      </section>
+
+      <!-- SECTION 3: THE COMPLETE 8-SEMESTER ROADMAP -->
+      <section id="roadmap" class="section-block reveal">
+        <div class="section-header">
+          <div class="section-eyebrow">4-Year Curriculum</div>
+          <h2 class="section-title">The Complete 8-Semester Roadmap</h2>
+          <p class="section-desc">Select any semester below to inspect its subjects, organized notes, and upcoming roadmap.</p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="filter-bar" id="filterBar" role="group" aria-label="Filter semesters">
+          <button type="button" class="filter-pill active" data-filter="all">All Semesters (8)</button>
+          <button type="button" class="filter-pill" data-filter="available" id="filterAvailBtn">Available Now (1)</button>
+          <button type="button" class="filter-pill" data-filter="coming-soon" id="filterSoonBtn">Coming Soon (7)</button>
+        </div>
+
+        <!-- 8 Semester Cards Grid -->
+        <div class="semester-grid" id="semesterGrid"></div>
+
+        <!-- Interactive Semester Spotlight Panel -->
+        <div class="spotlight-panel" id="spotlightPanel" aria-live="polite"></div>
+      </section>
+
+      <!-- SECTION 4: ONE CONSISTENT SYSTEM, SEMESTER 1 TO 8 -->
+      <section id="pdf-system" class="section-block reveal">
+        <div class="section-header">
+          <div class="section-eyebrow">Uniform Standard</div>
+          <h2 class="section-title">One Consistent System, Semester 1 to 8</h2>
+          <p class="section-desc">Every subject in every future semester follows the exact same clean 3-tier PDF format so you never waste time searching.</p>
+        </div>
+
+        <div class="system-grid">
+          <div class="tier-list">
+            <div class="tier-card">
+              <div class="tier-num">01</div>
+              <div>
+                <h4>Board Questions</h4>
+                <p>Year-wise National University previous board exam questions compiled cleanly per subject.</p>
+              </div>
+            </div>
+            <div class="tier-card">
+              <div class="tier-num">02</div>
+              <div>
+                <h4>Shortcut Basics</h4>
+                <p>Concise formulas, C syntax summaries, and quick-revision sheets for last-night exam prep.</p>
+              </div>
+            </div>
+            <div class="tier-card">
+              <div class="tier-num">03</div>
+              <div>
+                <h4>Topic-wise Solved</h4>
+                <p>Step-by-step solved problems, algorithms, and clean diagrams organized chapter by chapter.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimalist Golden-Hour Desk & Laptop Mockup -->
+          <div class="desk-mockup" aria-label="Minimalist laptop showing NU CSE Notes Store">
+            <div class="desk-sun"></div>
+            <div class="desk-table"></div>
+            <div class="laptop">
+              <div class="laptop-lid">
+                <div class="laptop-screen">
+                  <div class="mock-nav">
+                    <span>NU CSE Notes Store</span>
+                    <span style="color:#1757c2;">8-Semester Hub</span>
+                  </div>
+                  <div style="font-size:10px;font-weight:700;text-align:center;margin:2px 0;">Every semester. Every PDF. One place.</div>
+                  <div class="mock-grid">
+                    <div class="mock-sem live">Sem 1<br/>Live</div>
+                    <div class="mock-sem">Sem 2<br/>Soon</div>
+                    <div class="mock-sem">Sem 3<br/>Soon</div>
+                    <div class="mock-sem">Sem 4<br/>Soon</div>
+                    <div class="mock-sem">Sem 5<br/>Soon</div>
+                    <div class="mock-sem">Sem 6<br/>Soon</div>
+                    <div class="mock-sem">Sem 7<br/>Soon</div>
+                    <div class="mock-sem">Sem 8<br/>Soon</div>
+                  </div>
+                  <div class="mock-footer-bar">
+                    <span>510201 · 510203 · 510207</span>
+                    <strong style="color:#1757c2;">3-Tier PDFs</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-brand">NU CSE Notes Store</div>
+      <p class="footer-tag">Every semester. Every PDF. One place.</p>
+      <button type="button" id="footerReplayBtn" class="btn-secondary">Replay Cinematic Tour</button>
+    </footer>
+  </div>
+
+  <!-- Crisp PDF Snippet Preview Modal -->
+  <div class="modal-backdrop" id="pdfModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--accent-blue);text-transform:uppercase;letter-spacing:0.06em;" id="modalMeta">510201 · PDF Preview</div>
+          <h3 id="modalTitle" style="font-size:19px;margin-top:2px;">Board Questions</h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="chip-btn" style="flex:0;padding:6px 12px;">Close</button>
+      </div>
+      <div class="modal-code-box" id="modalSnippet"></div>
+      <div class="modal-actions">
+        <a href="#" id="modalOpenLink" target="_blank" rel="noopener" class="btn-primary" style="padding:10px 20px;font-size:13.5px;">Open Full PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compact Floating Cinematic Control Pill -->
+  <aside class="control-pill" aria-label="Cinematic controls">
+    <div class="ctrl-row">
+      <span class="ctrl-label">Cinematic Controls</span>
+      <span class="tour-status" id="tourStatus">Tour: Ready</span>
+    </div>
+    <div class="ctrl-row">
+      <button type="button" id="tourToggleBtn" class="chip-btn on">Play Tour</button>
+      <button type="button" id="tourReplayBtn" class="chip-btn">Replay</button>
+    </div>
+    <div class="preset-group" role="group" aria-label="Mood presets">
+      <button type="button" class="preset-btn active" data-preset="studio">Studio White</button>
+      <button type="button" class="preset-btn" data-preset="golden">Golden Hour</button>
+      <button type="button" class="preset-btn" data-preset="cinema">Dark Cinema</button>
+    </div>
+    <div class="ctrl-row">
+      <button type="button" id="grainToggleBtn" class="chip-btn on">Grain: On</button>
+      <button type="button" id="bgPauseBtn" class="chip-btn">Pause BG</button>
+    </div>
+  </aside>
+
+  <script>
+    /* =========================================================================
+       SITE_DATA — EDIT EVERYTHING FOR YOUR WEBSITE RIGHT HERE!
+       How to unlock a future semester (e.g., Semester 2):
+         1. Change status: "coming-soon"  -->  status: "available"
+         2. Paste your Google Drive / GitHub PDF links into each pdfUrl.
+         The navbar counter, progress bar, filters, and PDF buttons update automatically!
+       ========================================================================= */
+    const SITE_DATA = {
+      brand: {
+        title: "NU CSE Notes Store",
+        tagline: "Every semester. Every PDF. One place.",
+        subtitle: "Clean, organized notes, board questions, and study tools for National University CSE students."
+      },
+
+      toolkit: [
+        {
+          title: "CGPA Calculator",
+          tag: "Utility",
+          desc: "Calculate semester GPA and cumulative CGPA using official National University grading.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="18"/></svg>`
+        },
+        {
+          title: "Programming Hub",
+          tag: "Code",
+          desc: "Clean C, C++, Data Structures, and lab programs with readable explanations.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`
+        },
+        {
+          title: "Exam Suggestion",
+          tag: "Board Prep",
+          desc: "High-priority board exam questions and repeated topics curated before finals.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`
+        },
+        {
+          title: "Formula Sheets",
+          tag: "Quick Ref",
+          desc: "One-page physics, math, discrete structures, and circuit equations.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`
+        },
+        {
+          title: "Notes Library",
+          tag: "All PDFs",
+          desc: "Every semester's structured PDF archive sorted cleanly by course code.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
+        },
+        {
+          title: "Study Dashboard",
+          tag: "Tracker",
+          desc: "Track completed chapters, lab assignments, and semester milestones.",
+          url: "#roadmap",
+          icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>`
+        }
+      ],
+
+      semesters: [
+        {
+          id: 1,
+          title: "Semester 1",
+          year: "Year 1",
+          status: "available", // <-- Flip any future semester to "available" to unlock!
+          subjects: [
+            {
+              name: "Structured Programming Language",
+              code: "510201",
+              pdfs: [
+                {
+                  label: "Board Questions",
+                  pdfUrl: "#pdf-510201-board",
+                  snippet: "// NU CSE 510201 — Sample Board Question\n// Q: Write a C program to find the sum of 1 + 2 + ... + n\n#include <stdio.h>\nint main() {\n    int n = 10, sum = 0;\n    for (int i = 1; i <= n; i++) sum += i;\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}"
+                },
+                {
+                  label: "Shortcut Basics",
+                  pdfUrl: "#pdf-510201-basics",
+                  snippet: "// Quick C Syntax Reference\n// Data Types: int, float, double, char\n// Loops: for, while, do-while\n// Pointer: int *ptr = &value;"
+                },
+                {
+                  label: "Topic-wise Solved",
+                  pdfUrl: "#pdf-510201-solved",
+                  snippet: "// Topic: Recursion (Factorial)\nlong factorial(int n) {\n    if (n <= 1) return 1;\n    return n * factorial(n - 1);\n}"
+                }
+              ]
+            },
+            {
+              name: "Electrical and Electronic Circuits",
+              code: "510203",
+              pdfs: [
+                {
+                  label: "Board Questions",
+                  pdfUrl: "#pdf-510203-board",
+                  snippet: "NU CSE 510203 — Key Circuit Laws\n• Ohm's Law:       V = I × R\n• KCL (Node):      Σ I_in = Σ I_out\n• KVL (Loop):      Σ V = 0\n• Power:           P = V × I = I²R"
+                },
+                {
+                  label: "Shortcut Basics",
+                  pdfUrl: "#pdf-510203-basics",
+                  snippet: "Series & Parallel Equivalents\n• Series R:    R_eq = R1 + R2 + R3\n• Parallel R:  1/R_eq = 1/R1 + 1/R2\n• Thevenin:    V_th & R_th across load"
+                },
+                {
+                  label: "Topic-wise Solved",
+                  pdfUrl: "#pdf-510203-solved",
+                  snippet: "Solved Example: Nodal Analysis\nGiven V = 12V, R1 = 4Ω, R2 = 2Ω (series):\nI = V / (R1 + R2) = 12 / 6 = 2 A\nV_R2 = 2 A × 2 Ω = 4 V"
+                }
+              ]
+            },
+            {
+              name: "Physics",
+              code: "510207",
+              pdfs: [
+                {
+                  label: "Board Questions",
+                  pdfUrl: "#pdf-510207-board",
+                  snippet: "NU CSE 510207 — Mechanics & Waves\n• Newton's 2nd Law:   F = m × a\n• Kinematics:         v² = u² + 2as\n• Wave Velocity:      v = f × λ"
+                },
+                {
+                  label: "Shortcut Basics",
+                  pdfUrl: "#pdf-510207-basics",
+                  snippet: "Optics & Modern Physics\n• Snell's Law:        n1 sin(θ1) = n2 sin(θ2)\n• Photon Energy:      E = h × f = hc / λ\n• De Broglie:         λ = h / (m × v)"
+                },
+                {
+                  label: "Topic-wise Solved",
+                  pdfUrl: "#pdf-510207-solved",
+                  snippet: "Solved: Simple Harmonic Motion\nTime Period: T = 2π √(L / g)\nFor L = 1.0 m, g = 9.8 m/s²:\nT ≈ 2.007 seconds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 2,
+          title: "Semester 2",
+          year: "Year 1",
+          status: "coming-soon",
+          subjects: [
+            { name: "Digital Systems Design", code: "510221", pdfs: [] },
+            { name: "Discrete Mathematics", code: "510223", pdfs: [] },
+            { name: "Object Oriented Programming (C++)", code: "510225", pdfs: [] }
+          ]
+        },
+        {
+          id: 3,
+          title: "Semester 3",
+          year: "Year 2",
+          status: "coming-soon",
+          subjects: [
+            { name: "Data Structures", code: "520201", pdfs: [] },
+            { name: "Design & Analysis of Algorithms", code: "520203", pdfs: [] },
+            { name: "Linear Algebra", code: "520205", pdfs: [] }
+          ]
+        },
+        {
+          id: 4,
+          title: "Semester 4",
+          year: "Year 2",
+          status: "coming-soon",
+          subjects: [
+            { name: "Database Management Systems", code: "520221", pdfs: [] },
+            { name: "Computer Architecture", code: "520223", pdfs: [] },
+            { name: "Numerical Analysis", code: "520225", pdfs: [] }
+          ]
+        },
+        {
+          id: 5,
+          title: "Semester 5",
+          year: "Year 3",
+          status: "coming-soon",
+          subjects: [
+            { name: "Operating Systems", code: "530201", pdfs: [] },
+            { name: "Computer Networks", code: "530203", pdfs: [] },
+            { name: "Microprocessors & Assembly", code: "530205", pdfs: [] }
+          ]
+        },
+        {
+          id: 6,
+          title: "Semester 6",
+          year: "Year 3",
+          status: "coming-soon",
+          subjects: [
+            { name: "Software Engineering", code: "530221", pdfs: [] },
+            { name: "Web Engineering", code: "530223", pdfs: [] },
+            { name: "Theory of Computation", code: "530225", pdfs: [] }
+          ]
+        },
+        {
+          id: 7,
+          title: "Semester 7",
+          year: "Year 4",
+          status: "coming-soon",
+          subjects: [
+            { name: "Artificial Intelligence", code: "540201", pdfs: [] },
+            { name: "Compiler Design", code: "540203", pdfs: [] },
+            { name: "Computer Graphics", code: "540205", pdfs: [] }
+          ]
+        },
+        {
+          id: 8,
+          title: "Semester 8",
+          year: "Year 4",
+          status: "coming-soon",
+          subjects: [
+            { name: "Network & Cybersecurity", code: "540221", pdfs: [] },
+            { name: "Machine Learning", code: "540223", pdfs: [] },
+            { name: "Project & Thesis", code: "540225", pdfs: [] }
+          ]
+        }
+      ]
+    };
+
+    /* =========================================================================
+       APP RENDERER & INTERACTIVITY
+       ========================================================================= */
+    (function () {
+      'use strict';
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let activeFilter = 'all';
+      let selectedSemId = 1;
+
+      // 1. Populate Brand, Stats & Live Counters from SITE_DATA
+      function renderHeaderAndStats() {
+        const total = SITE_DATA.semesters.length;
+        const liveCount = SITE_DATA.semesters.filter(s => s.status === 'available').length;
+        const soonCount = total - liveCount;
+        const pct = Math.round((liveCount / total) * 100);
+
+        document.getElementById('navBrandTitle').textContent = SITE_DATA.brand.title;
+        document.getElementById('heroTitle').textContent = SITE_DATA.brand.title;
+        document.getElementById('heroTagline').textContent = SITE_DATA.brand.tagline;
+        document.getElementById('navLiveBadge').textContent = `${liveCount} / ${total} Semesters Live`;
+        document.getElementById('filterAvailBtn').textContent = `Available Now (${liveCount})`;
+        document.getElementById('filterSoonBtn').textContent = `Coming Soon (${soonCount})`;
+
+        document.getElementById('statStrip').innerHTML = `
+          <div class="stat-card">
+            <div class="stat-value">${total} Semesters</div>
+            <div class="stat-label">Complete 4-Year Roadmap</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${SITE_DATA.toolkit.length} Tools</div>
+            <div class="stat-label">Built-in Academic Toolkit</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">3-Tier PDFs</div>
+            <div class="stat-label">Board · Basics · Solved</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${liveCount} / ${total} Live</div>
+            <div class="stat-label">Archive Rollout (${pct}%)</div>
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+          </div>
+        `;
+      }
+
+      // 2. Render 6 Academic Toolkit Cards
+      function renderToolkit() {
+        const grid = document.getElementById('toolkitGrid');
+        grid.innerHTML = SITE_DATA.toolkit.map(tool => `
+          <a href="${tool.url}" class="toolkit-card tilt-card">
+            <div class="toolkit-top">
+              <div class="toolkit-icon">${tool.icon}</div>
+              <span class="toolkit-tag">${tool.tag}</span>
+            </div>
+            <div class="toolkit-title">${tool.title}</div>
+            <div class="toolkit-desc">${tool.desc}</div>
+          </a>
+        `).join('');
+
+        // Subtle 3D tilt on desktop
+        if (!prefersReducedMotion) {
+          grid.querySelectorAll('.tilt-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+              const r = card.getBoundingClientRect();
+              const x = (e.clientX - r.left) / r.width - 0.5;
+              const y = (e.clientY - r.top) / r.height - 0.5;
+              card.style.transform = `rotateY(${(x * 7).toFixed(2)}deg) rotateX(${(-y * 7).toFixed(2)}deg) translateY(-3px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+              card.style.transform = 'none';
+            });
+          });
+        }
+      }
+
+      // 3. Render 8 Semester Cards
+      function renderSemesters() {
+        const grid = document.getElementById('semesterGrid');
+        const list = SITE_DATA.semesters.filter(s => activeFilter === 'all' || s.status === activeFilter);
+
+        grid.innerHTML = list.map(sem => {
+          const isAvail = sem.status === 'available';
+          const isSel = sem.id === selectedSemId;
+          return `
+            <button type="button" class="semester-card ${isAvail ? 'available' : ''} ${isSel ? 'selected' : ''}" data-sem-id="${sem.id}">
+              <div>
+                <div class="sem-year">${sem.year}</div>
+                <div class="sem-title">${sem.title}</div>
+              </div>
+              <div class="sem-footer">
+                <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Available now' : 'Coming soon'}</span>
+                <span class="sem-count">${sem.subjects.length} Subjects</span>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-sem-id]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedSemId = Number(btn.dataset.semId);
+            renderSemesters();
+            renderSpotlight(selectedSemId);
+          });
+        });
+      }
+
+      // 4. Render Interactive Semester Spotlight Panel
+      function renderSpotlight(semId) {
+        const panel = document.getElementById('spotlightPanel');
+        const sem = SITE_DATA.semesters.find(s => s.id === semId) || SITE_DATA.semesters[0];
+        const isAvail = sem.status === 'available';
+
+        const subjectsHtml = sem.subjects.map((sub, subIdx) => {
+          const bodyHtml = isAvail && sub.pdfs && sub.pdfs.length
+            ? `<div class="pdf-rows">
+                ${sub.pdfs.map((pdf, pdfIdx) => `
+                  <button type="button" class="pdf-row-btn" data-open-pdf="${sem.id}:${subIdx}:${pdfIdx}">
+                    <span>${pdf.label}</span>
+                    <span class="pdf-tag">PDF</span>
+                  </button>
+                `).join('')}
+               </div>`
+            : `<div class="upcoming-note">
+                <strong>Upcoming Roadmap</strong><br/>
+                Board Questions, Shortcut Basics, and Topic-wise Solved PDFs are in preparation for this course.
+               </div>`;
+
+          return `
+            <article class="subject-card">
+              <div class="subject-head">
+                <div class="subject-name">${sub.name}</div>
+                <span class="subject-code">${sub.code}</span>
+              </div>
+              ${bodyHtml}
+            </article>
+          `;
+        }).join('');
+
+        panel.innerHTML = `
+          <div class="spotlight-header">
+            <div class="spotlight-title-wrap">
+              <h3>${sem.title} — ${sem.year}</h3>
+              <p>${isAvail ? 'All 3-tier PDF notes are ready to preview or download.' : 'Planned NU CSE curriculum preview — notes & PDFs in preparation.'}</p>
+            </div>
+            <span class="sem-badge ${isAvail ? 'live' : 'soon'}">${isAvail ? 'Available now' : 'Coming soon'}</span>
+          </div>
+          <div class="spotlight-subjects">${subjectsHtml}</div>
+        `;
+
+        // Attach PDF preview modal triggers
+        panel.querySelectorAll('[data-open-pdf]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const [sId, subIdx, pdfIdx] = btn.dataset.openPdf.split(':').map(Number);
+            const targetSem = SITE_DATA.semesters.find(s => s.id === sId);
+            const sub = targetSem.subjects[subIdx];
+            const pdf = sub.pdfs[pdfIdx];
+            openPdfModal(sub, pdf);
+          });
+        });
+      }
+
+      // 5. PDF Preview Modal
+      const pdfModal = document.getElementById('pdfModal');
+      function openPdfModal(sub, pdf) {
+        document.getElementById('modalMeta').textContent = `${sub.code} · ${sub.name}`;
+        document.getElementById('modalTitle').textContent = pdf.label;
+        document.getElementById('modalSnippet').textContent = pdf.snippet || 'PDF preview ready.';
+        document.getElementById('modalOpenLink').href = pdf.pdfUrl || '#';
+        pdfModal.classList.add('open');
+      }
+      document.getElementById('closeModalBtn').addEventListener('click', () => pdfModal.classList.remove('open'));
+      pdfModal.addEventListener('click', e => { if (e.target === pdfModal) pdfModal.classList.remove('open'); });
+
+      // 6. Filter Pills
+      document.querySelectorAll('[data-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll('[data-filter]').forEach(b => b.classList.toggle('active', b === btn));
+          renderSemesters();
+        });
+      });
+
+      // 7. IntersectionObserver Scroll Reveal
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      /* =======================================================================
+         AUTOMATIC CINEMATIC OVERVIEW TOUR
+         ======================================================================= */
+      const TOUR_STOPS = ['#hero', '#toolkit', '#roadmap', '#spotlightPanel', '#pdf-system', '#footer'];
+      let tourRunning = false;
+      let tourStep = 0;
+      let tourTimer = null;
+
+      const tourStatus = document.getElementById('tourStatus');
+      const tourToggleBtn = document.getElementById('tourToggleBtn');
+
+      function stopTour(label = 'Tour: Paused') {
+        tourRunning = false;
+        clearTimeout(tourTimer);
+        tourStatus.textContent = label;
+        tourToggleBtn.textContent = 'Play Tour';
+        tourToggleBtn.classList.add('on');
+      }
+
+      function advanceTour() {
+        if (!tourRunning) return;
+        const target = document.querySelector(TOUR_STOPS[tourStep]);
+        if (target) {
+          target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+        }
+        tourStatus.textContent = `Tour: ${tourStep + 1} / ${TOUR_STOPS.length}`;
+        tourStep++;
+        if (tourStep >= TOUR_STOPS.length) {
+          tourTimer = setTimeout(() => {
+            tourStep = 0;
+            stopTour('Tour: Finished');
+          }, 3400);
+        } else {
+          tourTimer = setTimeout(advanceTour, 3600);
+        }
+      }
+
+      function startTour(fromStart = false) {
+        if (fromStart) tourStep = 0;
+        tourRunning = true;
+        tourToggleBtn.textContent = 'Pause Tour';
+        advanceTour();
+      }
+
+      tourToggleBtn.addEventListener('click', () => tourRunning ? stopTour() : startTour(false));
+      document.getElementById('tourReplayBtn').addEventListener('click', () => startTour(true));
+      document.getElementById('navTourBtn').addEventListener('click', () => startTour(true));
+      document.getElementById('heroTourBtn').addEventListener('click', () => startTour(true));
+      document.getElementById('footerReplayBtn').addEventListener('click', () => startTour(true));
+
+      /* =======================================================================
+         3-LAYER CINEMATIC CANVAS BACKGROUND ENGINE
+         ======================================================================= */
+      const BG_CONFIG = {
+        preset: 'studio',
+        bokehCount: 9,
+        nodeCount: 34,
+        moteCount: 24,
+        gimbalSmoothness: 0.055,
+        tokens: ['int main()', 'O(n log n)', 'SELECT *', 'TCP/IP', 'V=IR', '01', '510201', 'AES-256']
+      };
+
+      const PALETTES = {
+        studio: {
+          bokeh: ['rgba(23, 87, 194, 0.07)', 'rgba(148, 163, 184, 0.09)', 'rgba(255, 255, 255, 0.50)'],
+          ray: 'rgba(255, 255, 255, 0.45)',
+          flareCore: 'rgba(23, 87, 194, 0.18)',
+          flareEdge: 'rgba(23, 87, 194, 0)',
+          nodeRgb: '23, 87, 194',
+          lineAlpha: 0.10,
+          tokenAlpha: 0.24,
+          mote: 'rgba(15, 23, 42, 0.14)'
+        },
+        golden: {
+          bokeh: ['rgba(251, 191, 36, 0.14)', 'rgba(245, 158, 11, 0.10)', 'rgba(255, 247, 237, 0.50)'],
+          ray: 'rgba(254, 215, 170, 0.24)',
+          flareCore: 'rgba(245, 158, 11, 0.26)',
+          flareEdge: 'rgba(245, 158, 11, 0)',
+          nodeRgb: '23, 87, 194',
+          lineAlpha: 0.09,
+          tokenAlpha: 0.22,
+          mote: 'rgba(217, 119, 6, 0.24)'
+        },
+        cinema: {
+          bokeh: ['rgba(59, 130, 246, 0.13)', 'rgba(148, 163, 184, 0.07)', 'rgba(37, 99, 235, 0.10)'],
+          ray: 'rgba(147, 197, 253, 0.08)',
+          flareCore: 'rgba(147, 197, 253, 0.28)',
+          flareEdge: 'rgba(59, 130, 246, 0)',
+          nodeRgb: '147, 197, 253',
+          lineAlpha: 0.13,
+          tokenAlpha: 0.28,
+          mote: 'rgba(226, 232, 240, 0.30)'
+        }
+      };
+
+      const canvas = document.getElementById('cinematic-bg');
+      const ctx = canvas.getContext('2d');
+      let W = window.innerWidth, H = window.innerHeight;
+      let bgPaused = prefersReducedMotion;
+      let tick = 0;
+
+      const gimbal = { tx: W * 0.5, ty: H * 0.35, x: W * 0.5, y: H * 0.35 };
+      let bokeh = [], nodes = [], motes = [];
+      const rand = (a, b) => Math.random() * (b - a) + a;
+
+      function initCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = window.innerWidth; H = window.innerHeight;
+        canvas.width = Math.floor(W * dpr);
+        canvas.height = Math.floor(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const scale = W < 640 ? 0.6 : 1;
+        bokeh = Array.from({ length: Math.round(BG_CONFIG.bokehCount * scale) }, (_, i) => ({
+          x: rand(0, W), y: rand(0, H), r: rand(90, 210), vx: rand(-0.12, 0.12), vy: rand(-0.1, 0.1), c: i % 3
+        }));
+        nodes = Array.from({ length: Math.round(BG_CONFIG.nodeCount * scale) }, (_, i) => ({
+          x: rand(0, W), y: rand(0, H), vx: rand(-0.25, 0.25), vy: rand(-0.22, 0.22),
+          r: i % 4 === 0 ? 2.2 : rand(1.3, 2.2),
+          token: i % 4 === 0 ? BG_CONFIG.tokens[i % BG_CONFIG.tokens.length] : null
+        }));
+        motes = Array.from({ length: Math.round(BG_CONFIG.moteCount * scale) }, () => ({
+          x: rand(0, W), y: rand(0, H), r: rand(0.9, 2.0), vx: rand(-0.12, 0.12), vy: rand(-0.28, -0.08), p: rand(0, 6.28)
+        }));
+      }
+
+      function drawBg() {
+        const pal = PALETTES[BG_CONFIG.preset] || PALETTES.studio;
+        gimbal.x += (gimbal.tx - gimbal.x) * BG_CONFIG.gimbalSmoothness;
+        gimbal.y += (gimbal.ty - gimbal.y) * BG_CONFIG.gimbalSmoothness;
+
+        ctx.clearRect(0, 0, W, H);
+
+        // Far Bokeh
+        const bx = (gimbal.x - W / 2) * 0.015, by = (gimbal.y - H / 2) * 0.015;
+        bokeh.forEach(b => {
+          b.x = (b.x + b.vx + W + b.r * 2) % (W + b.r * 2) - b.r;
+          b.y = (b.y + b.vy + H + b.r * 2) % (H + b.r * 2) - b.r;
+          const g = ctx.createRadialGradient(b.x - bx, b.y - by, 0, b.x - bx, b.y - by, b.r);
+          g.addColorStop(0, pal.bokeh[b.c]);
+          g.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.fillStyle = g;
+          ctx.beginPath(); ctx.arc(b.x - bx, b.y - by, b.r, 0, Math.PI * 2); ctx.fill();
+        });
+
+        // Diagonal Volumetric Light Rays
+        ctx.save();
+        [0.18, 0.55, 0.84].forEach((pos, idx) => {
+          ctx.save();
+          ctx.translate(W * pos + Math.sin(tick * 0.005 + idx) * 24, -H * 0.15);
+          ctx.rotate(0.42);
+          const rg = ctx.createLinearGradient(0, 0, 0, H * 1.3);
+          rg.addColorStop(0, pal.ray); rg.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.fillStyle = rg;
+          ctx.fillRect(-W * 0.1, 0, W * 0.2, H * 1.35);
+          ctx.restore();
+        });
+        ctx.restore();
+
+        // Mid CSE Blueprint Nodes & Tokens
+        const nxOff = (gimbal.x - W / 2) * 0.03, nyOff = (gimbal.y - H / 2) * 0.03;
+        nodes.forEach(n => {
+          n.x += n.vx; n.y += n.vy;
+          if (n.x < 0 || n.x > W) n.vx *= -1;
+          if (n.y < 0 || n.y > H) n.vy *= -1;
+        });
+
+        ctx.lineWidth = 0.85;
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            const d = Math.hypot(nodes[i].x - nodes[j].x, nodes[i].y - nodes[j].y);
+            if (d < 140) {
+              ctx.strokeStyle = `rgba(${pal.nodeRgb}, ${((1 - d / 140) * pal.lineAlpha).toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(nodes[i].x - nxOff, nodes[i].y - nyOff);
+              ctx.lineTo(nodes[j].x - nxOff, nodes[j].y - nyOff);
+              ctx.stroke();
+            }
+          }
+        }
+
+        ctx.font = '500 10.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.textAlign = 'center';
+        nodes.forEach(n => {
+          const x = n.x - nxOff, y = n.y - nyOff;
+          ctx.fillStyle = `rgba(${pal.nodeRgb}, ${(pal.tokenAlpha + 0.06).toFixed(2)})`;
+          ctx.beginPath(); ctx.arc(x, y, n.r, 0, Math.PI * 2); ctx.fill();
+          if (n.token) {
+            ctx.fillStyle = `rgba(${pal.nodeRgb}, ${pal.tokenAlpha})`;
+            ctx.fillText(n.token, x, y - 8);
+          }
+        });
+
+        // Gimbal Anamorphic Horizontal Lens Flare
+        const fw = Math.min(W * 0.5, 560);
+        const fg = ctx.createLinearGradient(gimbal.x - fw / 2, gimbal.y, gimbal.x + fw / 2, gimbal.y);
+        fg.addColorStop(0, pal.flareEdge); fg.addColorStop(0.5, pal.flareCore); fg.addColorStop(1, pal.flareEdge);
+        ctx.fillStyle = fg;
+        ctx.fillRect(gimbal.x - fw / 2, gimbal.y - 1.5, fw, 3);
+
+        // Near Floating Light Motes
+        const mxOff = (gimbal.x - W / 2) * 0.055, myOff = (gimbal.y - H / 2) * 0.055;
+        motes.forEach(m => {
+          m.x += m.vx; m.y += m.vy;
+          if (m.y < -10) { m.y = H + 10; m.x = rand(0, W); }
+          ctx.save();
+          ctx.globalAlpha = 0.5 + Math.sin(tick * 0.03 + m.p) * 0.4;
+          ctx.fillStyle = pal.mote;
+          ctx.beginPath(); ctx.arc(m.x - mxOff, m.y - myOff, m.r, 0, Math.PI * 2); ctx.fill();
+          ctx.restore();
+        });
+      }
+
+      function loop() {
+        if (!bgPaused) { tick++; drawBg(); }
+        requestAnimationFrame(loop);
+      }
+
+      window.addEventListener('resize', initCanvas);
+      window.addEventListener('mousemove', e => { gimbal.tx = e.clientX; gimbal.ty = e.clientY; }, { passive: true });
+
+      // Control Pill: Mood Presets, Grain & BG Pause
+      document.querySelectorAll('[data-preset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          BG_CONFIG.preset = btn.dataset.preset;
+          document.documentElement.setAttribute('data-theme', BG_CONFIG.preset);
+          document.querySelectorAll('[data-preset]').forEach(b => b.classList.toggle('active', b === btn));
+          drawBg();
+        });
+      });
+
+      const grainBtn = document.getElementById('grainToggleBtn');
+      grainBtn.addEventListener('click', () => {
+        const off = document.body.classList.toggle('no-grain');
+        grainBtn.classList.toggle('on', !off);
+        grainBtn.textContent = off ? 'Grain: Off' : 'Grain: On';
+      });
+
+      const bgPauseBtn = document.getElementById('bgPauseBtn');
+      bgPauseBtn.addEventListener('click', () => {
+        bgPaused = !bgPaused;
+        bgPauseBtn.classList.toggle('on', bgPaused);
+        bgPauseBtn.textContent = bgPaused ? 'Play BG' : 'Pause BG';
+      });
+
+      // Boot Everything
+      renderHeaderAndStats();
+      renderToolkit();
+      renderSemesters();
+      renderSpotlight(selectedSemId);
+      initCanvas();
+      drawBg();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

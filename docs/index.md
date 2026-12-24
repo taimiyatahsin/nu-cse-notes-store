@@ -28,6 +28,8 @@ Notes, board questions, exam suggestions, PDFs and study tools for NU CSE studen
 
 ## Cinematic overview
 
+[Open the full cinematic overview](cinematic-overview.html){ .md-button .md-button--primary }
+
 <div class="cine" id="cine-overview">
   <div class="cine-stage">
     <section class="cine-act is-active"><p class="cine-eyebrow">ACADEMIC HUB</p><h3>Your academic toolkit</h3><p>CGPA Calculator · Programming Hub · Exam Suggestion · Formula Sheets · Notes Library · Study Dashboard</p></section>
