@@ -71,7 +71,7 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 
 -   :material-function-variant: **Formula Sheets**
 
-    Quick references for Calculus, Physics and EEC.
+    Quick formula references for every semester.
 
     [View formula sheets](tools/formula-sheets.md)
 
