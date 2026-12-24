@@ -9,15 +9,6 @@ description: "Browse personal PDF notes for NU CSE first-semester subjects and l
 
 [PDF Library — Semester 1](../subjects/semester-1/pdf-library.md){ .md-button .md-button--primary }
 
-## Start here — exam suggestion PDFs
-
-Looking for the board-question, shortcut or solved PDFs? Jump straight to your subject:
-
-[SPL PDFs](#spl-pdfs){ .md-button .md-button--primary }
-[EEC PDFs](#eec-pdfs){ .md-button }
-[Physics PDFs](#physics-pdfs){ .md-button }
-[Exam suggestion hub](exam-suggestion.md){ .md-button }
-
 ## First Semester
 
 <details class="semester-toggle" markdown>
@@ -165,10 +156,4 @@ Coming soon.
 ## Semester 8
 
 Coming soon.
-
-**PDF actions:** The **View PDF** link opens the browser's built-in PDF viewer in a new tab. The **Download PDF** link requests a local download. Browser settings may affect whether a PDF opens or downloads automatically.
-
----
-
-*This library contains student-created study materials. Check course scope and academic requirements against the syllabus confirmed by your department.*
 

@@ -4,24 +4,12 @@ description: "Board-question checklists, exam suggestions, shortcut basics and t
 
 # Board Questions & Exam Suggestion
 
-One place for the first-semester board-question material: chapter/topic-wise question checklists grouped into **types**, must-do questions, shortcut basics, topic-wise solved model answers and downloadable PDFs.
-
 ## Downloadable PDFs
-
-All nine PDFs are also listed with view/download links in the [All PDFs Library](pdf-library.md), and on each subject's suggestion page:
 
 - **SPL:** [All Chapter Board Questions](../pdfs/semester-1/spl/SPL-510201-All-Chapter-Questions.pdf){ target="_blank" } (20 pages) · [Shortcut Basics](../pdfs/semester-1/spl/SPL-510201-Shortcut-Basics.pdf){ target="_blank" } (12 pages) · [Topic-wise Solved](../pdfs/semester-1/spl/SPL-510201-Topicwise-Solved.pdf){ target="_blank" } (8 pages)
 - **EEC:** [All Chapter Board Questions](../pdfs/semester-1/eec/EEC-510203-All-Chapter-Questions.pdf){ target="_blank" } (8 pages) · [Shortcut Basics](../pdfs/semester-1/eec/EEC-510203-Shortcut-Basics.pdf){ target="_blank" } (8 pages) · [Topic-wise Solved](../pdfs/semester-1/eec/EEC-510203-Topicwise-Solved.pdf){ target="_blank" } (5 pages)
 - **Physics:** [All Topic Board Questions](../pdfs/semester-1/physics/Physics-510207-All-Topic-Questions.pdf){ target="_blank" } (6 pages) · [Shortcut Basics](../pdfs/semester-1/physics/Physics-510207-Shortcut-Basics.pdf){ target="_blank" } (5 pages) · [Topic-wise Solved](../pdfs/semester-1/physics/Physics-510207-Topicwise-Solved.pdf){ target="_blank" } (4 pages)
 
-## How to use this suggestion
-
-1. Open your subject's **Board Questions & Exam Suggestion** checklist.
-2. Study one **type** at a time — do not solve hundreds of questions one by one.
-3. Clear the basics of that type from **Shortcut Basics**.
-4. Learn the model answer from **Topic-wise Solved**, then solve one must-do question yourself.
-5. Tick the type. Duplicate topics are marked, so study once and tick everywhere.
-6. In final revision, repeat only the highest-priority (★★★) types.
 
 !!! warning "Read this before you rely on a suggestion"
     These checklists are compiled from student-collected previous-year question lists, not from an official National University archive. Priority (★★★ / ★★ / ★) reflects repetition and recency in those lists only. No question is guaranteed to appear, and marks are not invented where the source lists do not show them. Confirm your syllabus, course scope and examination instructions with your department.
