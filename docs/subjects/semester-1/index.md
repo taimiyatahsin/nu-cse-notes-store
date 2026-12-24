@@ -46,6 +46,8 @@ Semester 1 exam PDFs, subject by subject. Each subject has the same three PDFs i
 
 </div>
 
+[Open the Semester 1 PDF Library](pdf-library.md){ .md-button .md-button--primary }
+
 ## Subjects
 
 <div class="grid cards" markdown>
