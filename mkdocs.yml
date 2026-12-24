@@ -97,6 +97,6 @@ extra_javascript:
 
 extra_css:
   - stylesheets/extra-green.css
-  - stylesheets/premium-academic-v5.css
+  - stylesheets/premium-academic-v6.css
 
 copyright: NU CSE Notes Store · Independent student learning resource
