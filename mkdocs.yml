@@ -84,11 +84,12 @@ extra_javascript:
   - javascripts/site-features-v2.js
   - javascripts/study-dashboard.js
   - javascripts/reading-position.js
+  - javascripts/main-pages-bar.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 extra_css:
   - stylesheets/extra-green.css
-  - stylesheets/premium-academic-v14.css
+  - stylesheets/premium-academic-v15.css
 
 copyright: NU CSE Notes Store · Independent student learning resource
