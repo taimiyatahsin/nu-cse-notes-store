@@ -29,9 +29,9 @@ Read online: [Board Questions & Exam Suggestion](../spl/board-question-suggestio
 - **SPL chapter 9 10 11** · [View PDF](../../pdfs/semester-1/spl/SPL%20chapter%209%2010%2011.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/SPL%20chapter%209%2010%2011.pdf){ download="SPL chapter 9 10 11.pdf" }
 - **SPL practical lab report** · [View PDF](../../pdfs/semester-1/spl/SPL_practical_lab_report.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/SPL_practical_lab_report.pdf){ download="SPL_practical_lab_report.pdf" }
 - **array** · [View PDF](../../pdfs/semester-1/spl/array.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/array.pdf){ download="array.pdf" }
-- **chapter 1 p94Ipge** · [View PDF](../../pdfs/semester-1/spl/chapter_1_p94Ipge.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_1_p94Ipge.pdf){ download="chapter_1_p94Ipge.pdf" }
-- **chapter 3 lCyZiIP** · [View PDF](../../pdfs/semester-1/spl/chapter_3_lCyZiIP.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_3_lCyZiIP.pdf){ download="chapter_3_lCyZiIP.pdf" }
-- **chapter 4 8nZc9MB** · [View PDF](../../pdfs/semester-1/spl/chapter_4_8nZc9MB.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_4_8nZc9MB.pdf){ download="chapter_4_8nZc9MB.pdf" }
+- **SPL Chapter 1** · [View PDF](../../pdfs/semester-1/spl/chapter_1_p94Ipge.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_1_p94Ipge.pdf){ download="chapter_1_p94Ipge.pdf" }
+- **SPL Chapter 3** · [View PDF](../../pdfs/semester-1/spl/chapter_3_lCyZiIP.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_3_lCyZiIP.pdf){ download="chapter_3_lCyZiIP.pdf" }
+- **SPL Chapter 4** · [View PDF](../../pdfs/semester-1/spl/chapter_4_8nZc9MB.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/chapter_4_8nZc9MB.pdf){ download="chapter_4_8nZc9MB.pdf" }
 - **function** · [View PDF](../../pdfs/semester-1/spl/function.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/function.pdf){ download="function.pdf" }
 - **lab report** · [View PDF](../../pdfs/semester-1/spl/lab_report.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/lab_report.pdf){ download="lab_report.pdf" }
 - **pointer** · [View PDF](../../pdfs/semester-1/spl/pointer.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/spl/pointer.pdf){ download="pointer.pdf" }
@@ -70,12 +70,12 @@ Read online: [Board Questions & Exam Suggestion](../eec/board-question-suggestio
 **Uploaded Calculus resources (7 PDFs)**
 
 - **Important Rules** · [View PDF](../../pdfs/semester-1/calculus/importentes_rules.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/importentes_rules.pdf){ download="importentes_rules.pdf" }
-- **Calculastheorem** · [View PDF](../../pdfs/semester-1/calculus/Calculastheorem.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/Calculastheorem.pdf){ download="Calculastheorem.pdf" }
+- **Calculus Theorem** · [View PDF](../../pdfs/semester-1/calculus/Calculastheorem.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/Calculastheorem.pdf){ download="Calculastheorem.pdf" }
 - **Calculus_Limit_Notes** · [View PDF](../../pdfs/semester-1/calculus/Calculus_Limit_Notes.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/Calculus_Limit_Notes.pdf){ download="Calculus_Limit_Notes.pdf" }
 - **calculus_Question** · [View PDF](../../pdfs/semester-1/calculus/calculus_Question.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/calculus_Question.pdf){ download="calculus_Question.pdf" }
-- **Chapter 9^M1 basic_260917_204611** · [View PDF](../../pdfs/semester-1/calculus/Chapter%209%5EM1%20basic_260917_204611.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/Chapter%209%5EM1%20basic_260917_204611.pdf){ download="Chapter 9^M1 basic_260917_204611.pdf" }
-- **M1 C10 BASIC F_260917_204531** · [View PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ download="M1 C10 BASIC F_260917_204531.pdf" }
-- **TRIGONMETRY Sheet final cor_260917_204630** · [View PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ download="TRIGONMETRY Sheet final cor_260917_204630.pdf" }
+- **Calculus Chapter 9 Basics** · [View PDF](../../pdfs/semester-1/calculus/Chapter%209%5EM1%20basic_260917_204611.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/Chapter%209%5EM1%20basic_260917_204611.pdf){ download="Chapter 9^M1 basic_260917_204611.pdf" }
+- **Calculus Chapter 10 Basics** · [View PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/M1%20C10%20BASIC%20F_260917_204531.pdf){ download="M1 C10 BASIC F_260917_204531.pdf" }
+- **Trigonometry Sheet** · [View PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/calculus/TRIGONMETRY%20Sheet%20final%20cor_260917_204630.pdf){ download="TRIGONMETRY Sheet final cor_260917_204630.pdf" }
 
 </details>
 

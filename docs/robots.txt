@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taimiyatahsin.github.io/nu-cse-notes-store/sitemap.xml
