@@ -134,5 +134,5 @@ These uploaded resources cover topics outside the nine reported midterm chapters
 - **Idiom and Phrases — MD Edrich Molla** · [View PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/Idiom%20and%20Phrases%20by%20MD%20EDRICH%20MOLLA%20.pdf){ download="Idiom and Phrases by MD EDRICH MOLLA .pdf" }
 - **WH Question** · [View PDF](../../pdfs/semester-1/eng/WH_question.pdf){ target="_blank" } · [Download PDF](../../pdfs/semester-1/eng/WH_question.pdf){ download="WH_question.pdf" }
 
-[Browse the full English PDF library](../../tools/pdf-library.md#english-510209) for all uploaded English resources.
+[Browse the full English PDF library](../semester-1/pdf-library.md) for all uploaded English resources.
 

@@ -33,4 +33,4 @@
 
 ## PDF resources
 
-No reading-comprehension-specific PDF was in the uploaded English folder. [Browse the English PDF library](../../tools/pdf-library.md#english-510209) for supplementary materials.
+No reading-comprehension-specific PDF was in the uploaded English folder. [Browse the English PDF library](../semester-1/pdf-library.md) for supplementary materials.
