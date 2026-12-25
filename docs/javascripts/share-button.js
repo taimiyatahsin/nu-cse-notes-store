@@ -2,7 +2,7 @@
   function add(){
     if(document.querySelector('.share-page-btn'))return;
     var b=document.createElement('button');
-    b.type='button';b.className='share-page-btn';b.textContent='Share';
+    b.type='button';b.className='share-page-btn';b.textContent='Share';b.setAttribute('aria-label','Share this page');
     b.onclick=function(){
       var data={title:document.title,url:location.href};
       if(navigator.share){navigator.share(data).catch(function(){});}
