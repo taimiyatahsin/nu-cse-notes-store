@@ -15,9 +15,9 @@ Notes, board questions and PDFs for NU CSE students.
 
 </div>
 
-## Cinematic overview
+## Overview
 
-[Open the full cinematic overview](cinematic-overview.html){ .md-button .md-button--primary }
+[Open the full overview](cinematic-overview.html){ .md-button .md-button--primary }
 
 <div class="cine" id="cine-overview">
   <div class="cine-stage">
