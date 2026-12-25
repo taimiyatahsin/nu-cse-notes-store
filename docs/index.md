@@ -41,9 +41,15 @@ document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playin
 ## Recently added
 
 1. [SPL Board Questions & Exam Suggestion](subjects/spl/board-question-suggestion.md)
-2. [EEC Board Questions & Exam Suggestion](subjects/eec/board-question-suggestion.md)
-3. [Physics Board Questions & Exam Suggestion](subjects/phy/board-question-suggestion.md)
-4. [Semester 1 PDF Library](subjects/semester-1/pdf-library.md)
+2. [SPL Shortcut Basics](subjects/spl/shortcut-basics.md)
+3. [SPL Topic-wise Solved](subjects/spl/topicwise-solved.md)
+4. [EEC Board Questions & Exam Suggestion](subjects/eec/board-question-suggestion.md)
+5. [EEC Shortcut Basics](subjects/eec/shortcut-basics.md)
+6. [EEC Topic-wise Solved](subjects/eec/topicwise-solved.md)
+7. [Physics Board Questions & Exam Suggestion](subjects/phy/board-question-suggestion.md)
+8. [Physics Shortcut Basics](subjects/phy/shortcut-basics.md)
+9. [Physics Topic-wise Solved](subjects/phy/topicwise-solved.md)
+10. [Semester 1 PDF Library](subjects/semester-1/pdf-library.md)
 
 ## Find it fast
 
