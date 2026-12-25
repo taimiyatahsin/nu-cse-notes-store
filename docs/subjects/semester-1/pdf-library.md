@@ -1,10 +1,5 @@
 # PDF Library — Semester 1
 
-All first-semester PDFs in one place, grouped by subject. Open a file in your browser or download a copy for offline study. This library belongs to Semester 1 only — other semesters get their own library inside their semester.
-
-[SPL PDFs](#spl-pdfs){ .md-button .md-button--primary }
-[EEC PDFs](#eec-pdfs){ .md-button }
-[Physics PDFs](#physics-pdfs){ .md-button }
 [Exam suggestion hub](../../tools/exam-suggestion.md){ .md-button }
 
 ## Subjects
