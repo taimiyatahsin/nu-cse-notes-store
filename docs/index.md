@@ -38,6 +38,13 @@ btn.onclick=function(){playing=!playing;btn.textContent=playing?'Pause':'Play'};
 document.getElementById('cine-replay').onclick=function(){t=0;i=0;show(0);playing=true;btn.textContent='Pause'};})();
 </script>
 
+## Recently added
+
+1. [SPL Board Questions & Exam Suggestion](subjects/spl/board-question-suggestion.md)
+2. [EEC Board Questions & Exam Suggestion](subjects/eec/board-question-suggestion.md)
+3. [Physics Board Questions & Exam Suggestion](subjects/phy/board-question-suggestion.md)
+4. [Semester 1 PDF Library](subjects/semester-1/pdf-library.md)
+
 ## Find it fast
 
 [Semester 1](subjects/semester-1/index.md){ .md-button .md-button--primary }
